@@ -3,7 +3,7 @@
 
 # Shadowbringers
 The Epic of Alexander
-* [PunishXIV](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Duties/Ultimate%20-%20The%20Weapon's%20Refrain.md)
+* [PunishXIV](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Duties/Ultimate%20-%20The%20Weapon's%20Refrain.md) : P2, P3 and P4
 * [Not Punish](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Duties/Ultimate%20-%20The%20Weapon's%20Refrain.md)
 
 # Stormblood
