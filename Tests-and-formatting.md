@@ -13,5 +13,7 @@ SIDEBAR
 [usermanual]: https://github.com/myproject/wiki/User-manual
 
 !! TOC was added into: 'README.test.md'
+
 !! Origin version of the file: 'README.test.md.orig.2018-02-04_192655'
+
 !! TOC added into a separate file: 'README.test.md.toc.2018-02-04_192655'
