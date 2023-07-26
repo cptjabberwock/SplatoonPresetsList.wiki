@@ -2,7 +2,7 @@
 * [Home][home]
   * [Contributors Thanks][contributors]
 # High-End Duties
-* [Ultimates][ultimate]
+* [Ultimates](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Ultimates)
 
 [home]: https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Home
 [ultimate]: https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Ultimates
