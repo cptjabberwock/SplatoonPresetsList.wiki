@@ -9,7 +9,7 @@ SIDEBAR
 [usermanual]: https://github.com/myproject/wiki/User-manual
 
 
-Can also be done like this: 
+Can also be done like this: (looks easier)
 
 # About Splatoon
 * [Home](https://github.com/myproject/wiki/Home)
