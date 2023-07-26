@@ -1,6 +1,6 @@
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
+* [About Splatoon][aboutsplatoon]
 * [User manual][usermanual]
 
 [home]: https://github.com/myproject/wiki/Home
