@@ -1,8 +1,7 @@
-# My menu
+# About Splatoon
 * [Home][home]
 * [About Splatoon][aboutsplatoon]
-* [User manual][usermanual]
-# My menu
+# High End Duties
 * [About Splatoon][aboutsplatoon]
    * [User manual][usermanual]
 
