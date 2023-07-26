@@ -12,4 +12,4 @@ SIDEBAR
 [aboutsplatoon]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
 
-!! 'This is a hidden text'
+!! : 'This is a hidden text'
