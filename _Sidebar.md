@@ -1,10 +1,9 @@
 # About Splatoon
 * [Home][home]
-* [About Splatoon][aboutsplatoon]
+ * [Contributors Thanks][contributors]
 # High End Duties
-* [About Splatoon][aboutsplatoon]
-   * [User manual][usermanual]
+* [Ultimates][ultimate]
 
-[home]: https://github.com/myproject/wiki/Home
-[aboutsplatoon]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Home
+[ultimate]: https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Ultimates
+[contributors]: https://github.com/myproject/wiki/User-manual
