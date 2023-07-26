@@ -1,6 +1,6 @@
 # About Splatoon
 * [Home][home]
- * [Contributors Thanks][contributors]
+  * [Contributors Thanks][contributors]
 # High End Duties
 * [Ultimates][ultimate]
 
