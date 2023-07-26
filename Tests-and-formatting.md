@@ -13,4 +13,4 @@ Can also be done like this:
 
 # About Splatoon
 * [Home](https://github.com/myproject/wiki/Home)
-   * [[About Splatoon](https://github.com/myproject/wiki/Technical-documentation)]
+   * [About Splatoon](https://github.com/myproject/wiki/Technical-documentation)
