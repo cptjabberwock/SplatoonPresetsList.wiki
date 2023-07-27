@@ -5,7 +5,7 @@ Splatoon allows you to put an infinite amount of waymarks in the world with diff
 
 Explanation on how it works and how it is installed [here](https://github.com/PunishXIV/Splatoon)
 
-This Wiki is made with the intent to regroup in one place all presets available and in some cases, explain what they do briefly.
+This Wiki is made with the intent to regroup in one place all presets available and in some cases, explain what they do briefly. It will be updated by myself and may be discontinued if I ever stop playing or grow tired of maintaining it myself.
 
 ## Attention! Please do not blindly import all presets. Some presets can repeat what they do in different manner. Please read and decide whether you need something first.
 
