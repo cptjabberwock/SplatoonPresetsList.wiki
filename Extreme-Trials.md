@@ -9,4 +9,6 @@
 # Heavensward
 
 # A Realm Reborn
+* [The Porta Decumana](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ARR/The%20Porta%20Decumana.md)
 * [The Bowl of Embers (Extreme) & (Hard)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ARR/The%20Bowl%20of%20Embers.md)
+* [The Striking Tree](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ARR/The%20Striking%20Tree.md)
