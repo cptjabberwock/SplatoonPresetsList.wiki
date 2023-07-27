@@ -7,6 +7,7 @@
 * [The Voidcast Dais (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20The%20Voidcast%20Dais.md)
 
 # Heavensward
+* [Thok ast Thok (Hard)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ARR/Thok%20ast%20Thok.md)
 
 # A Realm Reborn
 * [The Porta Decumana](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ARR/The%20Porta%20Decumana.md)
