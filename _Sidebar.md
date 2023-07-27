@@ -1,6 +1,6 @@
 # About Splatoon
 * [Home](https://github.com/cptjabberwock/SplatoonPresetsList/wiki)
-  * Contributors
+  * [Contributors](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Contributors)
 # High-End Duties
 * [Ultimates](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Ultimates)
 * [Raids (Normal/Savages)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Raids)
