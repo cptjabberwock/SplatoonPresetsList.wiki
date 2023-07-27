@@ -15,7 +15,7 @@
 ## Pandæmonium Normal
 
 # Shadowbringers
-## Savage
+## Eden Savage
 
 
 
