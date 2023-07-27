@@ -4,8 +4,8 @@
 # High-End Duties
 * [Ultimates](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Ultimates)
 * [Raids (Normal/Savages)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Raids)
-* [Extreme Trials](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Extremes)
-* [Unreal Trials](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Unreals)
+* [Extreme Trials](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Extreme-Trials)
+* [Unreal Trials](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Unreal-Trials)
 * Variant and Criterion Dungeons
 # Duties
 * Alliance Raids
