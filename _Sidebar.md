@@ -5,7 +5,7 @@
 * [Ultimates](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Ultimates)
 * [Raids (Normal/Savages)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Raids)
 * Extreme Trials
-* V&C Dungeons
+* Variant and Criterion Dungeons
 * Unreals
 # Duties
 * Alliance Raids
