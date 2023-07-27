@@ -9,26 +9,31 @@
 * [P7S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%207%20Savage.md)
 * P8S : [Part 1](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%208-1%20Savage.md) / [Part 2](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%208-2%20Savage.md)
 * [P9S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%209%20Savage.md)
+   * [Healer Stacks & Tank Spreads](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Raids/P9S.md)
 * [P10S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2010%20Savage.md)
 * [P11S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2011%20Savage.md)
 * P12S : [Part 1](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2012-1%20Savage.md) / [Part 2](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2012-2%20Savage.md)
-   *
-   * Caloric Theory
+   * [LC Starting position & P3 Support Helper](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Raids/p12s.md)
+   * Caloric Theory Fire/Wind Text under everyone's feet to make identification  of who has what easier during Caloric Theory 1
+
+```~Lv2~{"Name":"Caloric Theory Debuffs","Group":"P12S2","ZoneLockH":[178,1154],"ElementsL":[{"Name":"Pyrefaction","type":1,"radius":0.0,"overlayBGColor":1879048447,"overlayFScale":2.5,"overlayText":"Fire","refActorName":"*","refActorRequireBuff":true,"refActorBuffId":[3590]},{"Name":"Atmosfaction","type":1,"radius":0.0,"overlayBGColor":1879113474,"overlayFScale":2.5,"overlayText":"Wind","refActorName":"*","refActorRequireBuff":true,"refActorBuffId":[3591]}]}```
+
 ## Pandæmonium Normal
 * [P9N](https://github.com/Ksirashi/Presets/blob/main/Raids/Endwalker/P9%20Normal.md)
 * [P12N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Endwalker/P12N.md) : only Parthenos mechanic
 
 # Shadowbringers
 ## Eden Savage
-* E4S
-* E8S
-* E9S
-* E10S
-* E11S
-* E12S
+* [E4S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E4S.md)
+* [E8S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E8S.md) : Made with Unsync mode so later mechanics may be absent
+* [E10S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E10S.md)
+* [E11S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E11S.md)
+* [E12S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E12S.md) : Made with Unsync mode so later mechanics may be absent
+## Eden Normal
+* [E11N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E11N.md)
 
 # A Realm Reborn
 ## The Coils of Bahamut Normal
-* T9
+* [T9](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/ARR/Bahamut%20Turn%209.md)
 
 
