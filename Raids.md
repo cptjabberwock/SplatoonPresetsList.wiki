@@ -31,7 +31,7 @@
 * [E11N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E11N.md)
 
 # A Realm Reborn
-## The Coils of Bahamut Savage
+## The Coils of Bahamut Normal
 * [T9](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/ARR/Bahamut%20Turn%209.md)
 
 
