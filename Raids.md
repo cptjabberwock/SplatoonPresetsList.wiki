@@ -1,5 +1,5 @@
 # Endwalker
-## Savage
+## Pandæmonium Savage
 * [P1S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%201%20Savage.md)
 * [P2S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%202%20Savage.md)
 * [P3S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%203%20Savage.md)
@@ -12,7 +12,7 @@
 * [P10S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2010%20Savage.md)
 * [P11S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2011%20Savage.md)
 * P12S : [Part 1](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2012-1%20Savage.md) / [Part 2](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2012-2%20Savage.md)
-## Normal
+## Pandæmonium Normal
 
 # Shadowbringers
 ## Savage
