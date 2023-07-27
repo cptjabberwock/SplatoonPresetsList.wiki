@@ -20,7 +20,15 @@
 
 # Shadowbringers
 ## Eden Savage
+* E4S
+* E8S
+* E9S
+* E10S
+* E11S
+* E12S
 
-
+# A Realm Reborn
+## The Coils of Bahamut Normal
+* T9
 
 
