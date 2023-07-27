@@ -12,7 +12,11 @@
 * [P10S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2010%20Savage.md)
 * [P11S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2011%20Savage.md)
 * P12S : [Part 1](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2012-1%20Savage.md) / [Part 2](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2012-2%20Savage.md)
+   *
+   * Caloric Theory
 ## Pandæmonium Normal
+* [P9N](https://github.com/Ksirashi/Presets/blob/main/Raids/Endwalker/P9%20Normal.md)
+* [P12N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Endwalker/P12N.md) : only Parthenos mechanic
 
 # Shadowbringers
 ## Eden Savage
