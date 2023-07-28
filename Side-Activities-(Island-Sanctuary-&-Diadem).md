@@ -3,3 +3,6 @@
 
 # Heavensward
 * [The Diadem](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Heavensward%20conent/Diadem.md)
+
+* (JP) [The Diadem](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/The-Diadem/The-Diadem.md)
+   * Show nodes and routes for skill point farming (MIN & FSH)
