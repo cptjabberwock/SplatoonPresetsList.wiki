@@ -14,4 +14,4 @@
 * [Side Activities (Island & Diadem)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Side-Activities-(Island-Sanctuary-&-Diadem))
 # General
 * Misc and others
-* Blue Mage
+* [Blue Mage](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Blue-Mage)
