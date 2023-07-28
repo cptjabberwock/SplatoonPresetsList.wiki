@@ -12,16 +12,16 @@
 
 
 # Heavensward
-* [The Dusk Vigil](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Dusk%20Vigil.md) : Boss 3
-* [The Aery](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Aery.md) : Boss 1 & 2
-* [The Vault](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Heavensward/The%20Vault.md) : Boss 1 & 3
-* [The Great Gubal Library](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Great%20Gubal%20Library.md) : Boss 3
+* [51 The Dusk Vigil](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Dusk%20Vigil.md) : Boss 3
+* [55 The Aery](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Aery.md) : Boss 1 & 2
+* [57 The Vault](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Heavensward/The%20Vault.md) : Boss 1 & 3
+* [59 The Great Gubal Library](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Great%20Gubal%20Library.md) : Boss 3
 * [The Antitower](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Antitower.md) : Boss 1
 
 # A Realm Reborn
-* [Brayflox Longstop](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Brayflox%20Longstop.md) : Boss 3
-* [Castrum Meridianum](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Castrum%20Meridianum.md) : Boss 1
-* [The Praetorium](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/The%20Praetorium.md) : Boss 3
+* [32 Brayflox Longstop](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Brayflox%20Longstop.md) : Boss 3
+* [50 Castrum Meridianum](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Castrum%20Meridianum.md) : Boss 1
+* [50 The Praetorium](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/The%20Praetorium.md) : Boss 3
 
 
 
