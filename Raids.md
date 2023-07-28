@@ -15,6 +15,7 @@
 * P12S : [Part 1](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2012-1%20Savage.md) / [Part 2](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2012-2%20Savage.md)
    * [LC Starting position & P3 Support Helper](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Raids/p12s.md)
    * [Caloric Theory Fire/Wind Text Characters](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/P12S%20Caloric%20Theory%20by%20Saulchar.md)
+***
 * [Pandæmonium Savage Scripts](https://github.com/PunishXIV/Splatoon/tree/main/SplatoonScripts/Duties/Endwalker)
 
 ## Pandæmonium Normal
