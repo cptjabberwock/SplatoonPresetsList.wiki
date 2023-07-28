@@ -14,4 +14,4 @@
 * Palace of the Dead
 
 * (JP) Palace of the Dead [Mobs](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Palace-of-The-Dead-Mobs.md) & [Radar](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Palace-of-The-Dead-Radar.md)
-   *  Explanations Here
+   * Explanations Here
