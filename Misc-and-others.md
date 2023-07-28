@@ -1,8 +1,12 @@
 # Combat
 * Rings/Cones/etc around combat jobs
+* The Hunt
+   * [Endwalker A Rank Hunts](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Hunt%20A%20ranks.md)
+   * [Endwalker S Rank Hunts](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Hunt%20S%20ranks.md)
 
 # Gathering
-* Mining and Botany nodes Highlight
+* Mining and Botany
+   * [Highlight Nodes when on the correct job](https://github.com/PunishXIV/Splatoon/blob/main/Presets/DoL%20presets.md)
 
 # General QoL
-* Aether Currents
+* [Aether Currents](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Aether%20currents.md)
