@@ -11,3 +11,4 @@
 * [Dungeons](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Dungeons)
 * [Deep Dungeons](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Deep-Dungeons)
 * [Adventuring Forays (Eureka/Bozja)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Adventuring-Forays)
+* [Side Activities (Island & Diadem)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Side-Activities-(Island-Sanctuary-&-Diadem))
