@@ -16,6 +16,8 @@
    * [LC Starting position & P3 Support Helper](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Raids/p12s.md)
    * [Caloric Theory Fire/Wind Text Characters](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/P12S%20Caloric%20Theory%20by%20Saulchar.md)
 
+      * [Pandæmonium Savage Scripts](https://github.com/PunishXIV/Splatoon/tree/main/SplatoonScripts/Duties/Endwalker)
+
 ## Pandæmonium Normal
 * [P9N](https://github.com/Ksirashi/Presets/blob/main/Raids/Endwalker/P9%20Normal.md)
 * [P12N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Endwalker/P12N.md) : only Parthenos mechanic
