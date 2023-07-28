@@ -1,12 +1,12 @@
 # Endwalker
-* 83 - [The Tower of Babil](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Tower%20of%20Babil.md) : Boss 1, 2 & 3
-* 90 - [The Dead Ends](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Dead%20Ends.md) : Boss 1, 2 & 3
-* 90 - [Smileton](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Smileton.md) : Boss 2 & 3
-* 90 - [The Stigma Dreamscape](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Stigma%20Dreamscape.md) : Boss 1, 2 & 3
-* 90 - [Alzadaal's Legacy](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Alzadaal's%20Legacy.md) : Boss 1 & 2
-* 90 - [The Fell Court of Troia](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Fell%20Court%20of%20Troia.md) : Boss 1, 2 & 3
-* 90 - [Lapis Manalis](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Lapis%20Manalis.md) : Boss 1, 2 & 3
-* 90 - [The Aetherfont](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Aetherfont.md) : Boss 1 & 3
+* [83 - The Tower of Babil](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Tower%20of%20Babil.md) : Boss 1, 2 & 3
+* [90 - The Dead Ends](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Dead%20Ends.md) : Boss 1, 2 & 3
+* [90 - Smileton](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Smileton.md) : Boss 2 & 3
+* [90 - The Stigma Dreamscape](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Stigma%20Dreamscape.md) : Boss 1, 2 & 3
+* [90 - Alzadaal's Legacy](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Alzadaal's%20Legacy.md) : Boss 1 & 2
+* [90 - The Fell Court of Troia](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Fell%20Court%20of%20Troia.md) : Boss 1, 2 & 3
+* [90 - Lapis Manalis](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Lapis%20Manalis.md) : Boss 1, 2 & 3
+* [90 - The Aetherfont](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Aetherfont.md) : Boss 1 & 3
 
 # Shadowbringer
 * [71 - Holminster Switch](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Holminster%20Switch.md) : Boss 3
