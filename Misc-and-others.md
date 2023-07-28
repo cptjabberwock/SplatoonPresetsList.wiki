@@ -8,6 +8,8 @@
    * [Endwalker S Rank Hunts](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Hunt%20S%20ranks.md)
 * Treasure Hunt
    * [The Shifting Gymnasion Agonon](https://github.com/thakyZ/SPL_Presets)
+* Golden Saucer
+   * [Anyway The Wind Blows](https://github.com/thakyZ/SPL_Presets)
 
 
 # Gathering
