@@ -3,6 +3,8 @@
 * The Hunt
    * [Endwalker A Rank Hunts](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Hunt%20A%20ranks.md)
    * [Endwalker S Rank Hunts](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Hunt%20S%20ranks.md)
+* General Purpose Duty Presets
+   * [Marker Placements Helper (+ Alternative)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/General-purpose%20duty%20presets.md)
 
 # Gathering
 * Mining and Botany
