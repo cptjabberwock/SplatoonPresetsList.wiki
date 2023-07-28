@@ -1,5 +1,12 @@
 # Endwalker
-
+* 83 - [The Tower of Babil](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Tower%20of%20Babil.md) : Boss 1, 2 & 3
+* 90 - [The Dead Ends](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Dead%20Ends.md) : Boss 1, 2 & 3
+* 90 - [Smileton](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Smileton.md) : Boss 2 & 3
+* 90 - [The Stigma Dreamscape](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Stigma%20Dreamscape.md) : Boss 1, 2 & 3
+* 90 - [Alzadaal's Legacy](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Alzadaal's%20Legacy.md) : Boss 1 & 2
+* 90 - [The Fell Court of Troia](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Fell%20Court%20of%20Troia.md) : Boss 1, 2 & 3
+* 90 - [Lapis Manalis](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Lapis%20Manalis.md) : Boss 1, 2 & 3
+* 90 - [The Aetherfont](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Aetherfont.md) : Boss 1 & 3
 
 # Shadowbringer
 * [71 - Holminster Switch](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Holminster%20Switch.md) : Boss 3
@@ -19,24 +26,9 @@
 * [80 - The Antitower](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Antitower.md) : Boss 1
 
 # A Realm Reborn
-* [32 Brayflox Longstop](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Brayflox%20Longstop.md) : Boss 3
-* [50 Castrum Meridianum](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Castrum%20Meridianum.md) : Boss 1
-* [50 The Praetorium](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/The%20Praetorium.md) : Boss 3
-
-
-
-
-
-@Eclipse 
-    
-    83 - The Tower of Babil : Boss 1, 2 & 3
-    90 - The Dead Ends : Boss 1, 2 & 3
-    90 - Smileton : Boss 2 & 3
-    90 - The Stigma Dreamscape : Boss 1, 2 & 3
-    90 - Alzadaal's Legacy : Boss 1 & 2
-    90 - The Fell Court of Troia : Boss 1, 2 & 3
-    90 - Lapis Manalis : Boss 1, 2 & 3
-    90 - The Aetherfont : Boss 1 & 3
+* [32 - Brayflox Longstop](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Brayflox%20Longstop.md) : Boss 3
+* [50 - Castrum Meridianum](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Castrum%20Meridianum.md) : Boss 1
+* [50 - The Praetorium](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/The%20Praetorium.md) : Boss 3
 
 @Guy_ 
 
