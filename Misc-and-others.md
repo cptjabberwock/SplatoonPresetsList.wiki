@@ -4,7 +4,7 @@
 * General Purpose Duty Presets
    * [Marker Placements Helper (+ Alternative)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/General-purpose%20duty%20presets.md)
 * Quests
-   * [In From the Cold](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Quests/In%20from%20the%20cold.md) : Help for several objectives of this scenario where you are in the body of a Garlean Soldier
+   * [In From the Cold](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Quests/In%20from%20the%20cold.md) : Help for several objectives of this scenario
    * [Sage Council](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Quests/Sage%20Council.md) : Help find the NPCs in this annoying quest in Labyrinthos
 * The Hunt
    * [Endwalker A Rank Hunts](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Hunt%20A%20ranks.md)
