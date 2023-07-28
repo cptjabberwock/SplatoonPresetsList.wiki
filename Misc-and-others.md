@@ -4,16 +4,11 @@
    * [Forced March Arrow & DRK Countdown Living Dead](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/General/General%20Presets.md)
 * General Purpose Duty Presets
    * [Marker Placements Helper (+ Alternative)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/General-purpose%20duty%20presets.md)
-* Quests
-   * [In From the Cold](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Quests/In%20from%20the%20cold.md) : Help for several objectives of this scenario
-   * [Sage Council](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Quests/Sage%20Council.md) : Help find the NPCs in this annoying quest in Labyrinthos
 * The Hunt
    * [Endwalker A Rank Hunts](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Hunt%20A%20ranks.md)
    * [Endwalker S Rank Hunts](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Hunt%20S%20ranks.md)
 * Treasure Hunt
    * [The Shifting Gymnasion Agonon](https://github.com/thakyZ/SPL_Presets)
-* Golden Saucer
-   * [Anyway The Wind Blows](https://github.com/thakyZ/SPL_Presets)
 
 
 # Gathering
@@ -22,3 +17,8 @@
 
 # General QoL
 * [Aether Currents](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Aether%20currents.md)
+* Golden Saucer
+   * [Anyway The Wind Blows](https://github.com/thakyZ/SPL_Presets)
+* Quests
+   * [In From the Cold](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Quests/In%20from%20the%20cold.md) : Help for several objectives of this scenario
+   * [Sage Council](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Quests/Sage%20Council.md) : Help find the NPCs in this annoying quest in Labyrinthos
