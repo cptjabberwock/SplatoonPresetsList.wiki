@@ -11,7 +11,7 @@
 
 ### JP
 * [Ungeho](https://github.com/ungeho/MyDalamudPresets/tree/main/splatoon)
-* [AkiyoKusai](https://github.com/AkiyoKusai)
+* [AkiyoSama](https://github.com/AkiyoKusai)
 
 
 
