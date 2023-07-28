@@ -1,5 +1,6 @@
 # Combat
-* Rings/Cones/etc around combat jobs
+* Player and target presets for combat
+   * [Pixel Perfect, Cones & AOEs around player depending on job](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Player%20and%20target%20presets%20for%20combat.md)
 * General Purpose Duty Presets
    * [Marker Placements Helper (+ Alternative)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/General-purpose%20duty%20presets.md)
 * The Hunt
