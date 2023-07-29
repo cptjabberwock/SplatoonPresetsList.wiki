@@ -5,3 +5,5 @@
 * [Another Mount Rokkon (Normal & Savage)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Mount%20Rokkon(Normal%26Savage).md)
    * [(Alt) Another Mount Rokkon (Normal & Savage)](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Another%20Mount%20Rokkon.md) : Trash + Boss 1&2
    * [(Alt) Another Mount Rokkon (Normal & Savage)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Another%20Mount%20Rokkon%20Boss%203%20by%20Whysosirius.md) : Boss 3
+***
+* Another Aloalo Island
