@@ -11,5 +11,7 @@ This Wiki is made with the intent to regroup in one place all presets available 
 
 You can also visit [Nonu's website](https://rentry.co/Splatoon_Presets) if you prefer his format.
 
+
+***
 ### Changelog
 * 27/07/2023 - Initial Release
