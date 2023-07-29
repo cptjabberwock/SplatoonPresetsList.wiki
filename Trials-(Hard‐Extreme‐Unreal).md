@@ -5,12 +5,13 @@
 * [Storm's Crown (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20Barbariccia.md)
 * [Mount Ordeals (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20Mount%20Ordeals.md)
 * [The Voidcast Dais (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20The%20Voidcast%20Dais.md)
+* The Abyssal Fracture (Extreme) : **Release in 6.5**
 
 ## Unreal
 * [Ultima's Bane (Unreal)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Unreal%20-%20Ultima's%20Bane.md)
 * [Containment Bay P1T6 (Unreal)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Unreal%20-%20Containment%20Bay%20P1T6.md)
 * **[Containment Bay Z1T9 (Unreal)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Unreal%20-%20Containment%20Bay%20Z1T9.md) : Current**
-* The Singularity Reactor (Unreal) : 6.5
+* The Singularity Reactor (Unreal) : **Release in 6.5**
 
 # Heavensward
 * [Thok ast Thok (Hard)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ARR/Thok%20ast%20Thok.md)
