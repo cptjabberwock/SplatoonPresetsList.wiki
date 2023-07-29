@@ -8,6 +8,7 @@
 * [90 - Lapis Manalis](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Lapis%20Manalis.md) : Boss 1, 2 & 3
    *    [ 90 - Lapis Manalis](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Dungeons/Lapis%20Manalis.md) : Boss 1 & 2
 * [90 - The Aetherfont](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Aetherfont.md) : Boss 1 & 3
+* 90 - The Lunar Subterrane
 
 # Shadowbringer
 * [71 - Holminster Switch](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Holminster%20Switch.md) : Boss 3
