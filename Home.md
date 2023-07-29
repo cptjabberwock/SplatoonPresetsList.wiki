@@ -10,3 +10,6 @@ This Wiki is made with the intent to regroup in one place all presets available 
 ## Attention! Please do not blindly import all presets. Some presets can repeat what they do in different manner. Please read and decide whether you need something first.
 
 You can also visit [Nonu's website](https://rentry.co/Splatoon_Presets) if you prefer his format.
+
+### Changelog
+* 27/07/2023 - Initial Release
