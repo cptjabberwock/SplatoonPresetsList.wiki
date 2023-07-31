@@ -1,8 +1,14 @@
 # Shadowbringer
-## Bozja
+## Bozja Southern Front
 * [Bozja Critical Engagements](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Bozja%20CE.md) : 1/16 WIP
+## Zadnor
 * [Zadnor Critical Engagements](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Zadnor%20CE.md) : 2/15 WIP
    * [CE Time to Burn](https://github.com/thakyZ/SPL_Presets)
+## Raids
+* Castrum Lacus Litore
+* [Delubrum Reginae (Normal)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Delubrum%20Reginae%20(Normal).md)
+* Delubrum Reginae (Savage)
+* The Dalriada
 
 # Stormblood
 ## Eureka
