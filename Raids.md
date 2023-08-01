@@ -1,5 +1,5 @@
 # Endwalker
-## Pandæmonium Savage
+### Pandæmonium Savage
 * [P1S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%201%20Savage.md)
 * [P2S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%202%20Savage.md)
 * [P3S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%203%20Savage.md)
@@ -18,24 +18,24 @@
 ***
 * [Pandæmonium Savage Scripts](https://github.com/PunishXIV/Splatoon/tree/main/SplatoonScripts/Duties/Endwalker)
 
-## Pandæmonium Normal
+### Pandæmonium Normal
 * [P9N](https://github.com/Ksirashi/Presets/blob/main/Raids/Endwalker/P9%20Normal.md)
 * [P12N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Endwalker/P12N.md) : only Parthenos mechanic
 
 # Shadowbringers
-## Eden Savage
+### Eden Savage
 * [E4S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E4S.md)
 * [E8S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E8S.md) : Made with Unsync mode so later mechanics may be absent
 * [E10S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E10S.md)
 * [E11S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E11S.md)
 * [E12S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E12S.md) : Made with Unsync mode so later mechanics may be absent
-## Eden Normal
+### Eden Normal
 * [E11N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E11N.md)
 # Heavensward
-## Alexander Savage
+### Alexander Savage
 * [A12S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Heavensward/A12S.md)
 # A Realm Reborn
-## The Coils of Bahamut Normal
+### The Coils of Bahamut Normal
 * [T9](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/ARR/Bahamut%20Turn%209.md)
 
 
