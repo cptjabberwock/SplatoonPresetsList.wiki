@@ -31,7 +31,9 @@
 * [E12S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E12S.md) : Made with Unsync mode so later mechanics may be absent
 ## Eden Normal
 * [E11N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E11N.md)
-
+# Heavensward
+## Alexander Savage
+* [A12S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Heavensward/A12S.md)
 # A Realm Reborn
 ## The Coils of Bahamut Normal
 * [T9](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/ARR/Bahamut%20Turn%209.md)
