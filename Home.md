@@ -18,5 +18,5 @@ You can also visit [Nonu's website](https://rentry.co/Splatoon_Presets) if you p
 
 ***
 ### Changelog
-* 02/08/2023 - Dungeon "61 - The Sirensong Sea" added
+* 02/08/2023 - Dungeon "61 - The Sirensong Sea" added, Bozja - Castrum Lacus Litore added
 * 27/07/2023 - Initial Release
