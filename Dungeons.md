@@ -1,7 +1,7 @@
 # Endwalker
 * [83 - The Tower of Babil](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Tower%20of%20Babil.md) : Boss 1, 2 & 3
 * [90 - The Dead Ends](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Dead%20Ends.md) : Boss 1, 2 & 3
-* [90 - Smileton](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Smileton.md) : Boss 2 & 3
+* [90 - Smileton](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Smileton.md) : Boss 1, 2 & 3
 * [90 - The Stigma Dreamscape](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Stigma%20Dreamscape.md) : Boss 1, 2 & 3
 * [90 - Alzadaal's Legacy](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Alzadaal's%20Legacy.md) : Boss 1 & 2
 * [90 - The Fell Court of Troia](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Fell%20Court%20of%20Troia.md) : Boss 1, 2 & 3
