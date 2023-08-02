@@ -1,5 +1,6 @@
 # Endwalker
 * [83 - The Tower of Babil](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Tower%20of%20Babil.md) : Boss 1, 2 & 3
+* [89 - The Aitiascope](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Aitiascope.md) : Boss 1, 2 & 3
 * [90 - The Dead Ends](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Dead%20Ends.md) : Boss 1, 2 & 3
 * [90 - Smileton](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Smileton.md) : Boss 1, 2 & 3
 * [90 - The Stigma Dreamscape](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Stigma%20Dreamscape.md) : Boss 1, 2 & 3
