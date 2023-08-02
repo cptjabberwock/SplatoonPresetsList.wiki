@@ -6,3 +6,5 @@
 
 * (JP) [The Diadem](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/The-Diadem/The-Diadem.md)
    * Show nodes and routes for skill point farming (MIN & FSH)
+   * Display range is 100m
+   * Guideline for using High-Cordial and Cordial (HQ)
