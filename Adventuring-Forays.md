@@ -22,6 +22,8 @@
 * [Hydatos (Translated)]()
    * Explanation Here
 
+
+***
 * (JP) [Anemos](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/1.Anemos.md)
 * (JP) [Pagos](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/2.Pagos.md)
 * (JP) [Pyros](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/3.Pyros.md)
