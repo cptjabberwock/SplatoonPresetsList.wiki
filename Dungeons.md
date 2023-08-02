@@ -1,35 +1,35 @@
 # Endwalker
-* [83 - The Tower of Babil](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Tower%20of%20Babil.md) : Boss 1, 2 & 3
-* [89 - The Aitiascope](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Aitiascope.md) : Boss 1, 2 & 3
-* [90 - The Dead Ends](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Dead%20Ends.md) : Boss 1, 2 & 3
-* [90 - Smileton](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Smileton.md) : Boss 1, 2 & 3
-* [90 - The Stigma Dreamscape](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Stigma%20Dreamscape.md) : Boss 1, 2 & 3
-* [90 - Alzadaal's Legacy](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Alzadaal's%20Legacy.md) : Boss 1 & 2
-* [90 - The Fell Court of Troia](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Fell%20Court%20of%20Troia.md) : Boss 1, 2 & 3
+* 90 - The Lunar Subterrane : **Release in 6.5**
+* [90 - The Aetherfont](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Aetherfont.md) : Boss 1 & 3
 * [90 - Lapis Manalis](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Lapis%20Manalis.md) : Boss 1, 2 & 3
    *    [ 90 - Lapis Manalis](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Dungeons/Lapis%20Manalis.md) : Boss 1 & 2
-* [90 - The Aetherfont](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Aetherfont.md) : Boss 1 & 3
-* 90 - The Lunar Subterrane : **Release in 6.5**
+* [90 - The Fell Court of Troia](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Fell%20Court%20of%20Troia.md) : Boss 1, 2 & 3
+* [90 - Alzadaal's Legacy](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Alzadaal's%20Legacy.md) : Boss 1 & 2
+* [90 - The Stigma Dreamscape](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Stigma%20Dreamscape.md) : Boss 1, 2 & 3
+* [90 - Smileton](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Smileton.md) : Boss 1, 2 & 3
+* [90 - The Dead Ends](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Dead%20Ends.md) : Boss 1, 2 & 3
+* [89 - The Aitiascope](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Aitiascope.md) : Boss 1, 2 & 3
+* [83 - The Tower of Babil](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Tower%20of%20Babil.md) : Boss 1, 2 & 3
 
 # Shadowbringer
-* [71 - Holminster Switch](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Holminster%20Switch.md) : Boss 3
-* [73 - Dohn Mheg](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Dohn%20Mheg.md) : Boss 3
-* [75 - Qitana Ravel](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Qitana%20Ravel.md) : Boss 1 & 2 (+ necromancer looking minibosses 1 & 2)
-* [77 - Malikah's Well](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Malikah's%20Well.md) : Boss 2 & 3
 * [79 - Mt. Gulg](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Mt.%20Gulg.md) : Boss 1, 2 & 3 (and miniboss before Boss 3)
+* [77 - Malikah's Well](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Malikah's%20Well.md) : Boss 2 & 3
+* [71 - Holminster Switch](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Holminster%20Switch.md) : Boss 3
+* [75 - Qitana Ravel](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Qitana%20Ravel.md) : Boss 1 & 2 (+ necromancer looking minibosses 1 & 2)
+* [73 - Dohn Mheg](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Dohn%20Mheg.md) : Boss 3
 
 # Stormblood
 * [61 - The Sirensong Sea](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Stormblood/the%20Sirensong%20Sea.md) : Boss 3
 
 # Heavensward
-* [51 - The Dusk Vigil](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Dusk%20Vigil.md) : Boss 3
-* [55 - The Aery](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Aery.md) : Boss 1 & 2
-* [57 - The Vault](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Heavensward/The%20Vault.md) : Boss 1 & 3
-* [59 - The Great Gubal Library](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Great%20Gubal%20Library.md) : Boss 3
 * [60 - The Antitower](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Antitower.md) : Boss 1
+* [59 - The Great Gubal Library](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Great%20Gubal%20Library.md) : Boss 3
+* [57 - The Vault](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Heavensward/The%20Vault.md) : Boss 1 & 3
+* [55 - The Aery](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Aery.md) : Boss 1 & 2
+* [51 - The Dusk Vigil](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Heavensward/The%20Dusk%20Vigil.md) : Boss 3
 
 # A Realm Reborn
-* [32 - Brayflox Longstop](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Brayflox%20Longstop.md) : Boss 3
-* [38 - Cutter's Cry](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Dungeons/Cutters%20Cry.md) : Boss 2 & 3
-* [50 - Castrum Meridianum](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Castrum%20Meridianum.md) : Boss 1
 * [50 - The Praetorium](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/The%20Praetorium.md) : Boss 3
+* [50 - Castrum Meridianum](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Castrum%20Meridianum.md) : Boss 1
+* [38 - Cutter's Cry](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Dungeons/Cutters%20Cry.md) : Boss 2 & 3
+* [32 - Brayflox Longstop](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Brayflox%20Longstop.md) : Boss 3
