@@ -12,3 +12,8 @@
       * Red Spot : Bait: Diadem Red Balloon (Umbral Levin weather for the Rare catch)
       * Yellow Spot : Bait: Diadem Balloon Bug (Umbral Tempest weather for the Rare catch)
       * Brown Spot : Bait: Diadem Crane Fly (Umbral Flare weather for the Rare catch)
+
+
+***
+P
+* (JP) [The Diadem](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/The-Diadem/The-Diadem.md)
