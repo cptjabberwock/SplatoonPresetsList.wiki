@@ -14,17 +14,17 @@
 ## Eureka
 * [Eureka Chests locations + Sleeping Enemies Radius + Ovni Dispel Helper](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Eureka%20Bunny%20Chests%20Locations.md)
 * [Anemos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/1.Anemos%20(translated).md)
-   * Show the name of the NM triggered by the monsters
-   * Show and tether you to the nearby fairy when you discover it
+   * Display the name of the NM triggered by the monsters
+   * Display and tether you to the nearby fairy when you discover it
 * [Pagos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/2.Pagos%20(translated).md)
-   * Show the name of the NM triggered by the monsters
-   * Show and tether you to the nearby fairy when you discover it
+   * Display the name of the NM triggered by the monsters
+   * Display and tether you to the nearby fairy when you discover it
 * [Pyros (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/3.Pyros%20(translated).md)
-   * Show the name of the NM triggered by the monsters
-   * Show and tether you to the nearby fairy when you discover it
+   * Display the name of the NM triggered by the monsters
+   * Display and tether you to the nearby fairy when you discover it
 * [Hydatos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/4.Hydatos%20(translated).md)
-   * Show the name of the NM triggered by the monsters
-   * Show and tether you to the nearby fairy when you discover it
+   * Display the name of the NM triggered by the monsters
+   * Display and tether you to the nearby fairy when you discover it
 
 
 ***
