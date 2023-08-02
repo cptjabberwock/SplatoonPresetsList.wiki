@@ -13,11 +13,16 @@
 # Stormblood
 ## Eureka
 * [Eureka Chests locations + Sleeping Enemies Radius + Ovni Dispel Helper](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Eureka%20Bunny%20Chests%20Locations.md)
-* (JP) [Anemos](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/1.Anemos.md)
+* (JP) [Anemos](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/1.Anemos.md)https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/1.Anemos%20(translated).md
    * Explanation Here
-* (JP) [Pagos](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/2.Pagos.md)
+* (JP) [Pagos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/1.Anemos%20(translated).md)
    * Explanation Here
 * (JP) [Pyros](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/3.Pyros.md)
    * Explanation Here
 * (JP) [Hydatos](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/4.Hydatos.md)
    * Explanation Here
+
+* (JP) [Anemos](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/1.Anemos.md)
+* (JP) [Pagos](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/2.Pagos.md)
+* (JP) [Pyros](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/3.Pyros.md)
+* (JP) [Hydatos](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/4.Hydatos.md)
