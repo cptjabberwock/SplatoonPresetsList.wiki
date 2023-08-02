@@ -15,5 +15,5 @@
 
 
 ***
-### untranslated Presets
+### Untranslated Presets
 * (JP) [The Diadem](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/The-Diadem/The-Diadem.md)
