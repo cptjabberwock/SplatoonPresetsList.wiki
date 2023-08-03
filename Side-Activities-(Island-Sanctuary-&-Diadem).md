@@ -3,8 +3,7 @@
 
 # Heavensward
 * [The Diadem](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Heavensward%20conent/Diadem.md)
-
-* [The Diadem (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/The-Diadem%20(translated).md)
+* [(JP) The Diadem (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/The-Diadem%20(translated).md)
    * Show nodes and routes for skill point farming (MIN & FSH)
    * MIN
       * Guideline for using High-Cordial and Cordial (HQ)
