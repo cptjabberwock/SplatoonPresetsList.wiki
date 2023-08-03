@@ -18,7 +18,7 @@
    * Display and tether you to the nearby fairy when in range
 * [Pagos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/2.Pagos%20(translated).md)
    * Display and tether you to the nearby fairy when in range
-   * Display the detection range of sleeping Frozen Void Dragons (due to the uneven ground, the radius is a little larger: 12m + hitbox of sleeping dragons).
+   * Display the detection range of sleeping Frozen Void Dragons (due to the uneven ground, the radius is a little larger: 13m + hitbox of sleeping dragons).
    * Display the route to the Crystal Forge for the Frosted Protean Crystals.
    * Display the route to Minotaur brothers
    * Display the route to Horus & Arch Angra Mainyu
