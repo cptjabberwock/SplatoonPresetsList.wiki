@@ -1,20 +1,20 @@
 # Endwalker
 * [Eureka Orthos](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Deep%20Dungeon%20-%20Eureka%20Orthos.md)
-* [(JP) Eureka Orthos Mobs (translated)]()
+* [(JP) Eureka Orthos - Mobs (translated)]()
    * Explanations Here
-* [(JP) Eureka Orthos Radar (translated)]()
+* [(JP) Eureka Orthos - Radar (translated)]()
    * Explanations Here
 
 # Stormblood
-* [(JP) Heaven-on-High Mobs (translated)]()
+* [(JP) Heaven-on-High - Mobs (translated)]()
    * Explanations Here
-* [(JP) Heaven-on-High Radar (translated)]()
+* [(JP) Heaven-on-High - Radar (translated)]()
    * Explanations Here
 
 # A Realm Reborn
-* [(JP) Palace of the Dead Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Mobs%20(translated).md)
+* [(JP) Palace of the Dead - Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Mobs%20(translated).md)
    * Explanations Here
-* [(JP) Palace of the Dead Radar (translated)]()
+* [(JP) Palace of the Dead - Radar (translated)]()
    * Explanations Here
 
 ***
