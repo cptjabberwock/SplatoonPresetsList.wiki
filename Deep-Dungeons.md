@@ -14,7 +14,7 @@
 # A Realm Reborn
 * [(JP) Palace of the Dead Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Mobs%20(translated).md)
    * Explanations Here
-* [(JP) Palace of the Dead Radar (translated)]()
+* [(JP) Palace of the Dead Radar (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Radar%20(translated).md)
    * Explanations Here
 
 ***
