@@ -1,5 +1,3 @@
-![Splatoon](https://puni.sh/_next/image?url=https%3A%2F%2Flove.puni.sh%2Fresources%2Fsplatoon.png&w=256&q=100)
-
 # Welcome to Splatoon
 
 
