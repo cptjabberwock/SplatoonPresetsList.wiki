@@ -18,5 +18,8 @@ You can also visit [Nonu's website](https://rentry.co/Splatoon_Presets) if you p
 
 ***
 ### Changelog
+* 04/08/2023 : Delubrum Reginae Normal Tweaks and additions
+* 03/08/2023 : Diadem and Eureka presets from Ungeho (JP) translated in the wiki (can be imported fully translated)
+* 03/08/2023 : 85 - Vanaspati added 
 * 02/08/2023 - Dungeon "61 - The Sirensong Sea" added, Bozja - Castrum Lacus Litore added
 * 27/07/2023 - Initial Release
