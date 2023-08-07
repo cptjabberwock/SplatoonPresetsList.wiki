@@ -7,15 +7,15 @@
 
 # Stormblood
 * [(JP) Heaven-on-High Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Heaven-on-High-Mobs%20(translated).md) **WIP**
-   * Display enemies types of detections (Sight, Proximity, Sound, Touch)
-   * Display some informations on some bosses (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
+   * Display enemies types of detections (Sight, Proximity, Sound, Touch) (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
+   * Display some informations on some bosses
 * [(JP) Heaven-on-High Radar (translated)]() **WIP**
    * Explanations Here
 
 # A Realm Reborn
 * [(JP) Palace of the Dead Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Mobs%20(translated).md)
-   * Display enemies types of detections (Sight, Proximity, Sound, Touch)
-   * Display some informations on some bosses (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
+   * Display enemies types of detections (Sight, Proximity, Sound, Touch) (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
+   * Display some informations on some bosses
 * [(JP) Palace of the Dead Radar (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Radar%20(translated).md) **Still WIP on some things**
    * Mimics detection, Mandragoras detection, Traps hitboxes (To use with [Deep Dungeon Helper](https://github.com/Speshkitty/DalamudPlugins/blob/main/repo.json)), etc
    * Cairn of Passage detection, Chests detection, Buried treasure Detection
