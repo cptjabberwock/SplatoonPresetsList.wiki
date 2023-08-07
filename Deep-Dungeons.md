@@ -6,7 +6,7 @@
    * Explanations Here
 
 # Stormblood
-* [(JP) Heaven-on-High Mobs (translated)]()
+* [(JP) Heaven-on-High Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Heaven-on-High-Mobs%20(translated).md)
    * Explanations Here
 * [(JP) Heaven-on-High Radar (translated)]()
    * Explanations Here
