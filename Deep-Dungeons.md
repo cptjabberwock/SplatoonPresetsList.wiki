@@ -3,7 +3,9 @@
 * [(JP) Eureka Orthos Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Eureka-Orthos-Mobs%20(translated).md) **WIP**
    * Explanations Here
 * [(JP) Eureka Orthos Radar (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Eureka-Orthos-Radar%20(translated).md) **WIP**
-   * Explanations Here
+   * Mimics detection, Mandragoras detection, Traps hitboxes (To use with [Deep Dungeon Helper](https://github.com/Speshkitty/DalamudPlugins/blob/main/repo.json)), etc
+   * Cairn of Passage detection, Chests detection, Buried treasure Detection
+   * Display Dreadbeasts detection & the buff they give on death
 
 # Stormblood
 * [(JP) Heaven-on-High Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Heaven-on-High-Mobs%20(translated).md)
