@@ -6,10 +6,10 @@
    * Explanations Here
 
 # Stormblood
-* [(JP) Heaven-on-High Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Heaven-on-High-Mobs%20(translated).md) **WIP**
+* [(JP) Heaven-on-High Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Heaven-on-High-Mobs%20(translated).md)
    * Display enemies types of detections (Sight, Proximity, Sound, Touch) (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
    * Display some informations on some bosses
-* [(JP) Heaven-on-High Radar (translated)]() **WIP**
+* [(JP) Heaven-on-High Radar (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Heaven-on-High-Radar%20(translated).md)
    * Explanations Here
 
 # A Realm Reborn
