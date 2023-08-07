@@ -13,9 +13,11 @@
 
 # A Realm Reborn
 * [(JP) Palace of the Dead Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Mobs%20(translated).md)
-   * Explanations Here
+   * Display enemies types of detections (Sight, Proximity, Sound, Contact)
+   * Display some informations on some bosses (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
 * [(JP) Palace of the Dead Radar (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Radar%20(translated).md)
-   * Explanations Here
+   * Mimics detection, Mandragoras detection, Trap Hitboxes (To use with [Deep Dungeon Helper](https://github.com/Speshkitty/DalamudPlugins/blob/main/repo.json)), etc
+   * Cairn of Passage detection, Chests detection, Buried treasure Detection
 
 ***
 ### Untranslated Presets
