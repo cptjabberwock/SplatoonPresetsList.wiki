@@ -1,15 +1,15 @@
 # Endwalker
 * [Eureka Orthos](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Deep%20Dungeon%20-%20Eureka%20Orthos.md)
-* [(JP) Eureka Orthos Mobs (translated)]()
+* [(JP) Eureka Orthos Mobs (translated)]() **WIP**
    * Explanations Here
-* [(JP) Eureka Orthos Radar (translated)]()
+* [(JP) Eureka Orthos Radar (translated)]() **WIP**
    * Explanations Here
 
 # Stormblood
 * [(JP) Heaven-on-High Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Heaven-on-High-Mobs%20(translated).md) **WIP**
    * Display enemies types of detections (Sight, Proximity, Sound, Contact)
    * Display some informations on some bosses (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
-* [(JP) Heaven-on-High Radar (translated)]()
+* [(JP) Heaven-on-High Radar (translated)]() **WIP**
    * Explanations Here
 
 # A Realm Reborn
