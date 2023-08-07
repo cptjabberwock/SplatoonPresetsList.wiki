@@ -1,8 +1,8 @@
 # Endwalker
 * [Eureka Orthos](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Deep%20Dungeon%20-%20Eureka%20Orthos.md)
-* [(JP) Eureka Orthos Mobs (translated)]() **WIP**
+* [(JP) Eureka Orthos Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Eureka-Orthos-Mobs%20(translated).md) **WIP**
    * Explanations Here
-* [(JP) Eureka Orthos Radar (translated)]() **WIP**
+* [(JP) Eureka Orthos Radar (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Eureka-Orthos-Radar%20(translated).md) **WIP**
    * Explanations Here
 
 # Stormblood
