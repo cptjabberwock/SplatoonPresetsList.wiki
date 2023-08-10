@@ -9,6 +9,6 @@
 
 # Stormblood
 * [The Unending Coil of Bahamut - UCoB](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Duties/Ultimate%20-%20The%20Unending%20Coil%20of%20Bahamud.md)
-   * [Heavensfall, Tethers & Dragon baits Scripts](https://github.com/PunishXIV/Splatoon/tree/main/SplatoonScripts/Duties/Stormblood)
+   * [Nael Phase Callouts](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Ultimates/UCoB.md)
 * [The Weapon's Refrain - UWU](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Duties/Ultimate%20-%20The%20Weapon's%20Refrain.md)
 
