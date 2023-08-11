@@ -1,6 +1,6 @@
 # Endwalker
 * [Eureka Orthos](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Deep%20Dungeon%20-%20Eureka%20Orthos.md)
-   * [Trap Names]() : After using a Protomander of Sight so you may use them to your advantage
+   * [Trap Names](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Deep%20Dungeons%20Trap%20Names.md) : After using a Protomander of Sight so you may use them to your advantage
 * [(JP) Eureka Orthos Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Eureka-Orthos-Mobs%20(translated).md)
    * Display enemies types of detections (Sight, Proximity, Sound, Touch) (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
    * Display some informations on some bosses
