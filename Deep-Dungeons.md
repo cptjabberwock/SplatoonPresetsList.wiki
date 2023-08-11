@@ -24,7 +24,7 @@
    * Mimics detection, Mandragoras detection, Traps hitboxes (To use with [Deep Dungeon Helper](https://github.com/Speshkitty/DalamudPlugins/blob/main/repo.json)), etc
    * Cairn of Passage detection, Chests detection, Buried treasure Detection
 ***
-* [All DD Trap Names](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Deep%20Dungeons%20Trap%20Names.md) : After using a Protomander of Sight so you may use them to your advantage
+* [All DD Trap Names](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Deep%20Dungeons%20Trap%20Names.md) : After using a Pomander of Sight so you may use them to your advantage
 ***
 ### Untranslated Presets
 * (JP) Palace of the Dead [Mobs](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Palace-of-The-Dead-Mobs.md) & [Radar](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Palace-of-The-Dead-Radar.md)
