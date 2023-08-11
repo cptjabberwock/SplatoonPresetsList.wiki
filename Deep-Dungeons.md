@@ -7,7 +7,6 @@
    * Mimics detection, Mandragoras detection, Traps hitboxes (To use with [Deep Dungeon Helper](https://github.com/Speshkitty/DalamudPlugins/blob/main/repo.json)), etc
    * Cairn of Passage detection, Chests detection, Buried treasure Detection
    * Display Dreadbeasts detection & the buff they give on death
-* [Trap Names](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Deep%20Dungeons%20Trap%20Names.md) : After using a Protomander of Sight so you may use them to your advantage
 
 # Stormblood
 * [(JP) Heaven-on-High Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Heaven-on-High-Mobs%20(translated).md)
@@ -16,7 +15,6 @@
 * [(JP) Heaven-on-High Radar (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Heaven-on-High-Radar%20(translated).md)
    * Mimics detection, Mandragoras detection, Traps hitboxes (To use with [Deep Dungeon Helper](https://github.com/Speshkitty/DalamudPlugins/blob/main/repo.json)), etc
    * Cairn of Passage detection, Chests detection, Buried treasure Detection
-* [Trap Names](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Deep%20Dungeons%20Trap%20Names.md) : After using a Protomander of Sight so you may use them to your advantage
 
 # A Realm Reborn
 * [(JP) Palace of the Dead Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Mobs%20(translated).md)
@@ -25,8 +23,8 @@
 * [(JP) Palace of the Dead Radar (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Radar%20(translated).md) **Still WIP on some things**
    * Mimics detection, Mandragoras detection, Traps hitboxes (To use with [Deep Dungeon Helper](https://github.com/Speshkitty/DalamudPlugins/blob/main/repo.json)), etc
    * Cairn of Passage detection, Chests detection, Buried treasure Detection
-* [Trap Names](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Deep%20Dungeons%20Trap%20Names.md) : After using a Protomander of Sight so you may use them to your advantage
-
+***
+* [All DD Trap Names](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Deep%20Dungeons%20Trap%20Names.md) : After using a Protomander of Sight so you may use them to your advantage
 ***
 ### Untranslated Presets
 * (JP) Palace of the Dead [Mobs](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Palace-of-The-Dead-Mobs.md) & [Radar](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Palace-of-The-Dead-Radar.md)
