@@ -18,6 +18,7 @@ You can also visit [Nonu's website](https://rentry.co/Splatoon_Presets) if you p
 
 ***
 ### Changelog
+* 11/08/2023 : Eureka Orthos Traps Names 
 * 07/08/2023 : Deep Dungeons translation full release (PotD, HoH & EO)
 * 04/08/2023 : Delubrum Reginae Normal Tweaks and additions
 * 03/08/2023 : Diadem and Eureka presets from Ungeho (JP) translated in the wiki (can be imported fully translated)
