@@ -9,7 +9,7 @@
    * Display Dreadbeasts detection & the buff they give on death
 
 # Stormblood
-* [(JP) Heaven-on-High Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Heaven-on-High-Mobs%20(translated).md)
+* [(JP) Heaven-on-High Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Heaven-on-High-Mobs%20(translated).md) : 21-100
    * Display enemies types of detections (Sight, Proximity, Sound, Touch) (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
    * Display some informations on some bosses
 * [(JP) Heaven-on-High Radar (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Heaven-on-High-Radar%20(translated).md)
@@ -17,7 +17,7 @@
    * Cairn of Passage detection, Chests detection, Buried treasure Detection
 
 # A Realm Reborn
-* [(JP) Palace of the Dead Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Mobs%20(translated).md)
+* [(JP) Palace of the Dead Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Mobs%20(translated).md) : 51-200
    * Display enemies types of detections (Sight, Proximity, Sound, Touch) (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
    * Display some informations on some bosses
 * [(JP) Palace of the Dead Radar (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Radar%20(translated).md) **Still WIP on some things**
