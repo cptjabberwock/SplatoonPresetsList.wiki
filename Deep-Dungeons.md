@@ -20,7 +20,7 @@
 * [(JP) Palace of the Dead Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Mobs%20(translated).md) : 51-200
    * Display enemies types of detections (Sight, Proximity, Sound, Touch) (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
    * Display some informations on some bosses
-* [(JP) Palace of the Dead Radar (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Radar%20(translated).md) **Still WIP on some things**
+* [(JP) Palace of the Dead Radar (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/Palace-of-The-Dead-Radar%20(translated).md)
    * Mimics detection, Mandragoras detection, Traps hitboxes (To use with [Deep Dungeon Helper](https://github.com/Speshkitty/DalamudPlugins/blob/main/repo.json)), etc
    * Cairn of Passage detection, Chests detection, Buried treasure Detection
 ***
