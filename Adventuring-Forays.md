@@ -2,6 +2,8 @@
 ## Bozja Southern Front
 * [Bozja Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Bozja%20CE.md) : 2/15 WIP
    * Vigil for the Lost is entirely telegraphed natively
+* [Bozja CE & Misc](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja%20CE%20&%20Misc.md)
+   * Proximity Detection for Riders and Dolls in Z3
 
 ## Zadnor
 * [Zadnor Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Zadnor%20CE.md) : 2/15 WIP
