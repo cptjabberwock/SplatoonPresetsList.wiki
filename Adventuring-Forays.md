@@ -1,4 +1,4 @@
-# Shadowbringer
+# Shadowbringer (Bozja)
 ## Bozja Southern Front
 * [Bozja Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Bozja%20CE.md) : 2/15 WIP
 * [Bozja CE & Misc](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja%20CE%20&%20Misc.md)
@@ -18,7 +18,7 @@
 * Delubrum Reginae (Savage)
 * The Dalriada
 
-# Stormblood
+# Stormblood (Eureka)
 ## Eureka
 * [Eureka Chests locations + Sleeping Enemies Radius + Ovni Dispel Helper](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Eureka%20Bunny%20Chests%20Locations.md)
 * [(JP) Anemos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/1.Anemos%20(translated).md)
