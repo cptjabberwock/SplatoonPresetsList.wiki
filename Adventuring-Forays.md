@@ -7,7 +7,7 @@
 
 ## Zadnor
 * [Zadnor Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Zadnor%20CE.md) : 2/15 WIP
-   * [CE Time to Burn](https://github.com/thakyZ/SPL_Presets)
+   * [CE Time to Burn (@NekoBoiNick)](https://github.com/thakyZ/SPL_Presets)
 * [Zadnor & Misc](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Zadnor%20CE%20&%20Misc.md)
    * Sight Detection for Zadnor Golems in Z3
 
