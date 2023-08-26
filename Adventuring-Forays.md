@@ -1,21 +1,21 @@
 # Shadowbringer (Bozja)
 ## Bozja Southern Front
 * [Bozja Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Bozja%20CE.md) : 2/15 WIP
-* [Bozja CE & Misc](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja%20CE%20&%20Misc.md)
+* [Bozja CE & Misc](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja/Bozja%20CE%20%26%20Misc.md)
    * Proximity Detection for Riders and Dolls in Z3
    * Vigil for the Lost is entirely telegraphed natively
 
 ## Zadnor
 * [Zadnor Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Zadnor%20CE.md) : 2/15 WIP
    * [CE Time to Burn (@NekoBoiNick)](https://github.com/thakyZ/SPL_Presets)
-* [Zadnor & Misc](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Zadnor%20CE%20&%20Misc.md)
+* [Zadnor & Misc](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja/Zadnor%20CE%20%26%20Misc.md)
    * Sight Detection for Zadnor Golems in Z3
 
 ## Raids
-* [Castrum Lacus Litore](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Castrum%20Lacus%20Litore.md)
-* [Delubrum Reginae (Normal)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Delubrum%20Reginae%20(Normal).md)
+* [Castrum Lacus Litore](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja/Castrum%20Lacus%20Litore.md)
+* [Delubrum Reginae (Normal)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja/Delubrum%20Reginae%20(Normal).md)
    * [The Queen Chess](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/The%20Queen%20(Normal).md)
-* Delubrum Reginae (Savage)
+* [Delubrum Reginae (Savage)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja/Delubrum%20Reginae%20(Savage).md)
 * The Dalriada
 
 # Stormblood (Eureka)
