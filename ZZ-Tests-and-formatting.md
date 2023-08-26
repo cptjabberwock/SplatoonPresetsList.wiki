@@ -1,16 +1,12 @@
 SIDEBAR
-
-# About Splatoon
-* [Home][home]
-   * [About Splatoon][aboutsplatoon]
-
-[home]: https://github.com/myproject/wiki/Home
-[aboutsplatoon]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
-
-
-Can also be done like this: (looks easier)
-
 # About Splatoon
 * [Home](https://github.com/myproject/wiki/Home)
    * [About Splatoon](https://github.com/myproject/wiki/Technical-documentation)
+
+Personal made and reworks of Presets
+
+Kit's Forced March
+
+```
+~Lv2~{"Name":"Forced March","Group":"General","ElementsL":[{"Name":"Forward","type":3,"refY":1.0,"offY":15.0,"radius":0.0,"color":3372154880,"thicc":10.0,"refActorRequireBuff":true,"refActorBuffId":[1293,1958,2161,2381,3538],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"includeRotation":true},{"Name":"Forward","type":3,"refX":1.0,"refY":3.0,"offY":4.0,"radius":0.0,"color":3372154880,"thicc":10.0,"refActorRequireBuff":true,"refActorBuffId":[1293,1958,2161,2381,3538],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"includeRotation":true},{"Name":"Forward","type":3,"refX":-1.0,"refY":3.0,"offY":4.0,"radius":0.0,"color":3372154880,"thicc":10.0,"refActorRequireBuff":true,"refActorBuffId":[1293,1958,2161,2381,3538],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"includeRotation":true},{"Name":"Right","type":3,"refY":1.0,"offY":15.0,"radius":0.0,"color":3372154880,"thicc":10.0,"refActorRequireBuff":true,"refActorBuffId":[1296,1961,2164,2384,3541],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"includeRotation":true,"AdditionalRotation":1.5707964},{"Name":"Right","type":3,"refX":1.0,"refY":3.0,"offY":4.0,"radius":0.0,"color":3372154880,"thicc":10.0,"refActorRequireBuff":true,"refActorBuffId":[1296,1961,2164,2384,3541],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"includeRotation":true,"AdditionalRotation":1.5707964},{"Name":"Right","type":3,"refX":-1.0,"refY":3.0,"offY":4.0,"radius":0.0,"color":3372154880,"thicc":10.0,"refActorRequireBuff":true,"refActorBuffId":[1296,1961,2164,2384,3541],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"includeRotation":true,"AdditionalRotation":1.5707964},{"Name":"Left","type":3,"refY":1.0,"offY":15.0,"radius":0.0,"color":3372154880,"thicc":10.0,"refActorRequireBuff":true,"refActorBuffId":[1295,1960,2163,2383,3540],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"includeRotation":true,"AdditionalRotation":4.712389},{"Name":"Left","type":3,"refX":1.0,"refY":3.0,"offY":4.0,"radius":0.0,"color":3372154880,"thicc":10.0,"refActorRequireBuff":true,"refActorBuffId":[1295,1960,2163,2383,3540],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"includeRotation":true,"AdditionalRotation":4.712389},{"Name":"Left","type":3,"refX":-1.0,"refY":3.0,"offY":4.0,"radius":0.0,"color":3372154880,"thicc":10.0,"refActorRequireBuff":true,"refActorBuffId":[1295,1960,2163,2383,3540],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"includeRotation":true,"AdditionalRotation":4.712389},{"Name":"Rear","type":3,"refY":1.0,"offY":15.0,"radius":0.0,"color":3372154880,"thicc":10.0,"refActorName":"*","refActorRequireBuff":true,"refActorBuffId":[1294,1959,2162,2382,3539],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"includeRotation":true,"AdditionalRotation":3.1415927},{"Name":"Rear","type":3,"refX":1.0,"refY":3.0,"offY":4.0,"radius":0.0,"color":3372154880,"thicc":10.0,"refActorName":"*","refActorRequireBuff":true,"refActorBuffId":[1294,1959,2162,2382,3539],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"includeRotation":true,"AdditionalRotation":3.1415927},{"Name":"Rear","type":3,"refX":-1.0,"refY":3.0,"offY":4.0,"radius":0.0,"color":3372154880,"thicc":10.0,"refActorName":"*","refActorRequireBuff":true,"refActorBuffId":[1294,1959,2162,2382,3539],"refActorUseBuffTime":true,"refActorBuffTimeMax":8.0,"refActorType":1,"includeRotation":true,"AdditionalRotation":3.1415927}]}
+```
