@@ -3,8 +3,8 @@ SIDEBAR
 * [Home](https://github.com/myproject/wiki/Home)
    * [About Splatoon](https://github.com/myproject/wiki/Technical-documentation)
 
-Personal made and reworks of Presets
-
+***
+# Personal made and reworks of Presets
 Kit's Forced March
 * Changed size from 4 to 15 to have 5 meters of distance traveled per second
    * Assuming all forced marchs have the same duration
