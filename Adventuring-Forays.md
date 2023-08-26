@@ -9,6 +9,7 @@
 * [Zadnor Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Zadnor%20CE.md) : 2/15 WIP
    * [CE Time to Burn](https://github.com/thakyZ/SPL_Presets)
 * [Zadnor & Misc](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Zadnor%20CE%20&%20Misc.md)
+   * Sight Detection for Zadnor Golems (they are the most dangerous mobs that have the most chance to aggro when doing Skirmishes)
 
 ## Raids
 * [Castrum Lacus Litore](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Castrum%20Lacus%20Litore.md)
