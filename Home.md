@@ -18,6 +18,7 @@ You can also visit [Nonu's website](https://rentry.co/Splatoon_Presets) if you p
 
 ***
 ### Changelog
+* 27/08/2023 : Added Trinity Avowed's Arsenal and Gleaming Arrows mechanic to (Delubrum Reginae Savage)
 * 26/08/2023 : Added Both Bozja & Zadnor presets for Critical engagements and some Rank V mobs detection (because they are in the way and slap hard)
 * 11/08/2023 : Deep Dungeons Traps Names when using Sight Pom
 * 07/08/2023 : Deep Dungeons translation full release (PotD, HoH & EO)
