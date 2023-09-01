@@ -1,14 +1,14 @@
 # Shadowbringer (Bozja)
 ## Bozja Southern Front
 * [Bozja Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Bozja%20CE.md) : 2/15 WIP
-* [Bozja CE & Misc](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja/Bozja%20CE%20%26%20Misc.md)
+* [Bozja CE & Misc (@Cpt_Jabberwock)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja/Bozja%20CE%20%26%20Misc.md)
    * Proximity Detection for Riders and Dolls in Z3
    * Vigil for the Lost is entirely telegraphed natively
 
 ## Zadnor
 * [Zadnor Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Zadnor%20CE.md) : 2/15 WIP
    * [CE Time to Burn (@NekoBoiNick)](https://github.com/thakyZ/SPL_Presets)
-* [Zadnor & Misc](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja/Zadnor%20CE%20%26%20Misc.md)
+* [Zadnor & Misc (@Cpt_Jabberwock)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja/Zadnor%20CE%20%26%20Misc.md)
    * Sight Detection for Zadnor Golems in Z3
 
 ## Raids
