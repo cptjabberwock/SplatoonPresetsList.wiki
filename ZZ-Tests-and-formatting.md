@@ -44,7 +44,6 @@ Examples
 </details>
 ```
 
-Screenshot
 <details>
   <summary>Screenshot</summary>
   <img src="https://fakeimg.pl/200">
@@ -57,7 +56,6 @@ Screenshot
 </details>
 ```
 
-Screenshot
 <details>
   <summary>Screenshot</summary>
   ![img](https://fakeimg.pl/200)
