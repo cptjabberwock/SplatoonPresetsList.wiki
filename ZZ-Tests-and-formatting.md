@@ -31,3 +31,31 @@ Kit's Forced March
 
 
 </details>
+
+
+
+When adding images in spoiler/details, the image must be i in HTML format, not markdown:
+Examples
+
+`<details>`
+  `<summary>Screenshot</summary>`
+  `<img src="https://fakeimg.pl/200">`
+`</details>`
+
+Screenshot
+<details>
+  <summary>Screenshot</summary>
+  <img src="https://fakeimg.pl/200">
+</details>
+
+`<details>`
+  `<summary>Screenshot</summary>`
+  `![img](https://fakeimg.pl/200)`
+`</details>`
+
+Screenshot
+
+<details>
+  <summary>Screenshot</summary>
+  ![img](https://fakeimg.pl/200)
+</details>
