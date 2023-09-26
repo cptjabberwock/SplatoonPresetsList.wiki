@@ -16,7 +16,8 @@
 * [Delubrum Reginae (Normal)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja/Delubrum%20Reginae%20(Normal).md)
    * [The Queen Chess](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/The%20Queen%20(Normal).md)
 * [Delubrum Reginae (Savage)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja/Delubrum%20Reginae%20(Savage).md) : VERY VERY WIP
-* The Dalriada
+* [The Dalriada (@kit](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Dalriada.md)
+   * 4th Legion, Orbs, Diablo Armament (need to check this preset)
 
 # Stormblood (Eureka)
 ## Eureka
