@@ -34,7 +34,8 @@ Kit's Forced March
 
 
 
-There are 2 ways of doing 
+There are 2 ways of doing images spoiler
+
 Examples
 
 ```
