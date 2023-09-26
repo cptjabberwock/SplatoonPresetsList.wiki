@@ -13,6 +13,10 @@
 * **[Containment Bay Z1T9 (Unreal)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Unreal%20-%20Containment%20Bay%20Z1T9.md) : Current**
 * The Singularity Reactor (Unreal) : **Release in 6.5**
 
+# Shadowbringer
+* [The Minstrel's Ballad: Hades's Elegy](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ShB/Hades%20EX.md)
+* [The Dancing Plague (Extreme)
+](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ShB/Titania%20EX.md)
 # Heavensward
 * [Thok ast Thok (Hard)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ARR/Thok%20ast%20Thok.md)
 
