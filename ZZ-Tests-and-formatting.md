@@ -34,7 +34,7 @@ Kit's Forced March
 
 
 
-When adding images in spoiler/details, the image must be i in HTML format, not markdown:
+There are 2 ways of doing 
 Examples
 
 ```
@@ -58,6 +58,7 @@ Examples
 
 <details>
   <summary>Screenshot</summary>
+
 
   ![img](https://fakeimg.pl/200)
 </details>
