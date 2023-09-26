@@ -49,16 +49,17 @@ Examples
   <img src="https://fakeimg.pl/200">
 </details>
 
+For the second, there needs to be a line break after the summary
 ```
 <details>
   <summary>Screenshot</summary>
+
   ![img](https://fakeimg.pl/200)
 </details>
 ```
 
 <details>
   <summary>Screenshot</summary>
-
 
   ![img](https://fakeimg.pl/200)
 </details>
