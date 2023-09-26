@@ -14,9 +14,10 @@
 * The Singularity Reactor (Unreal) : **Release in 6.5**
 
 # Shadowbringer
-* [The Minstrel's Ballad: Hades's Elegy](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ShB/Hades%20EX.md)
+* [The Minstrel's Ballad: Hades's Elegy](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ShB/Hades%20EX.md): Shadow Spread | Bad Faith | Arcane Font | (Missing orbs mechanic) | Exaflares Safe Spot (Still super tight) | Dark Seal
 * [The Dancing Plague (Extreme)
-](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ShB/Titania%20EX.md)
+](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ShB/Titania%20EX.md): Phantom Rune | Spirit of Wood | Spirit of Dew
+
 # Heavensward
 * [Thok ast Thok (Hard)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ARR/Thok%20ast%20Thok.md)
 
