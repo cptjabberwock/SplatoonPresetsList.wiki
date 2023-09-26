@@ -19,7 +19,7 @@
 
 ### Pandæmonium Normal
 * [P9N](https://github.com/Ksirashi/Presets/blob/main/Raids/Endwalker/P9%20Normal.md)
-* [P12N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Endwalker/P12N.md) : only Parthenos mechanic
+* [P12N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Endwalker/P12N.md) : Tiles || Parthenos
 
 # Shadowbringers
 ### Eden Savage
