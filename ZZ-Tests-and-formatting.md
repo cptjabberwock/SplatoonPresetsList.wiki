@@ -58,5 +58,6 @@ Examples
 
 <details>
   <summary>Screenshot</summary>
+
   ![img](https://fakeimg.pl/200)
 </details>
