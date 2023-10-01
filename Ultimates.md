@@ -3,16 +3,16 @@
    * <details>
        <summary>Phases</summary>
 
-       * [Phase 1 - Omega](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol/Phase%201%20-%20Omega.md)
-       * [Phase 2 - Omega M & F](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol/Phase%202%20-%20Omega%20M%20and%20F.md)
-       * [Phase 3 - Final Omega](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol/Phase%203%20-%20Final%20omega.md)
-       * [Phase 4 - Restarted Omega](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol/Phase%204%20-%20Restarted%20Omega.md)
-       * [Phase 5 - Dynamis Omega - 1. Delta](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol/Phase%205%20-%20Dynamis%20Omega%20-%201.%20Delta.md)
-       * [Phase 5 - Dynamis Omega - 2. Sigma](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol/Phase%205%20-%20Dynamis%20Omega%20-%202.%20Sigma.md)
-       * [Phase 5 - Dynamis Omega - 3. Omega](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol/Phase%205%20-%20Dynamis%20Omega%20-%203.%20Omega.md)
-       * [Phase 5 - Dynamis Omega](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol/Phase%205%20-%20Dynamis%20Omega.md)
-       * [Phase 6 - Alpha Omega](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol/Phase%206%20-%20Alpha%20Omega.md)
+       * [General Fight Triggers](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/0.%20General%20Fight%20triggers.md)
+       * [Phase 1 - Vault Knights](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%201%20-%20Vault%20Knights.md)
+       * [Phase 2 - Thordan](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%202%20-%20Thordan.md)
+       * [Phase 3 - Nidhogg](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%203%20-%20Nidhogg.md)
+       * [Phase 4 - Eyes](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%204%20-%20Eyes.md)
+       * [Phase 5 - Alternative Timeline Thordan](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%205%20-%20Alternative%20timeline%20Thordan.md)
+       * [Phase 6 - Nidhogg & Hraesvelgr](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%206%20-%20Nidhogg%20and%20Hraesvelgr.md)
+       * [Phase 7 - Dragon-king Thordan](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%207%20-%20Dragon-king%20Thordan.md)
      </details>
+* [The Omega Protocol - TOP](https://github.com/PunishXIV/Splatoon/tree/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol)
 
 # Shadowbringers
 * [The Epic of Alexander - TEA](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Shadowbringers%20content/Duties/Ultimate%20-%20The%20Epic%20of%20Alexander.md)
