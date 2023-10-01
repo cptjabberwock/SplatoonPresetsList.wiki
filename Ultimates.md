@@ -12,7 +12,6 @@
        * [Phase 6 - Nidhogg & Hraesvelgr](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%206%20-%20Nidhogg%20and%20Hraesvelgr.md)
        * [Phase 7 - Dragon-king Thordan](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%207%20-%20Dragon-king%20Thordan.md)
      </details>
-
 * [The Omega Protocol - TOP](https://github.com/PunishXIV/Splatoon/tree/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol)
 
 # Shadowbringers
