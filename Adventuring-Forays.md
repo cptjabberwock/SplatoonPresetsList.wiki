@@ -29,23 +29,34 @@
        * Display the name of the NM triggered by the monsters
        * Display and tether you to the nearby fairy when in range
      </details>
-
 * [(JP) Pagos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/2.Pagos%20(translated).md)
-   * Display the name of the NM triggered by the monsters
-   * Display and tether you to the nearby fairy when in range
-   * Display the detection range of sleeping Frozen Voidragons (due to the uneven ground, the radius is a little larger: 13m + hitbox of sleeping dragons)
-   * Display the route to the Crystal Forge for the Frosted Protean Crystals.
-   * Display the route to Minotaur brothers
-   * Display the route to Horus & Arch Angra Mainyu
-   * Display the route to Louhi
-* [(JP) Pyros (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/3.Pyros%20(translated).md)
-   * Display the name of the NM triggered by the monsters
-   * Display and tether you to the nearby fairy when in range
-   * Display the detection range of sleeping Flame Voidragons (due to the uneven ground, the radius is a little larger: 13m + hitbox of sleeping dragons)
-* [(JP) Hydatos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/4.Hydatos%20(translated).md)
-   * Display the name of the NM triggered by the monsters
-   * Display and tether you to the nearby fairy when in range
+   * <details>
+      <summary>Features</summary>
 
+       * Display the name of the NM triggered by the monsters
+       * Display and tether you to the nearby fairy when in range
+       * Display the detection range of sleeping Frozen Voidragons (due to the uneven ground, the radius is a little larger: 13m + hitbox of sleeping dragons)
+       * Display the route to the Crystal Forge for the Frosted Protean Crystals.
+       * Display the route to Minotaur brothers
+       * Display the route to Horus & Arch Angra Mainyu
+       * Display the route to Louhi
+     </details>
+
+* [(JP) Pyros (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/3.Pyros%20(translated).md)
+   * <details>
+      <summary>Features</summary>
+
+       * Display the name of the NM triggered by the monsters
+       * Display and tether you to the nearby fairy when in range
+       * Display the detection range of sleeping Flame Voidragons (due to the uneven ground, the radius is a little larger: 13m + hitbox of sleeping dragons)
+     </details>
+* [(JP) Hydatos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/4.Hydatos%20(translated).md)
+   * <details>
+      <summary>Features</summary>
+
+       * Display the name of the NM triggered by the monsters
+       * Display and tether you to the nearby fairy when in range
+     </details>
 
 ***
 ### Untranslated Presets
