@@ -41,7 +41,6 @@
        * Display the route to Horus & Arch Angra Mainyu
        * Display the route to Louhi
      </details>
-
 * [(JP) Pyros (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/3.Pyros%20(translated).md)
    * <details>
       <summary>Features</summary>
