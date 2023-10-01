@@ -22,7 +22,6 @@ Kit's Forced March
   ```javascript
   console.log("I'm a code block!");
   ```
-  
 </details>
 ```
 
