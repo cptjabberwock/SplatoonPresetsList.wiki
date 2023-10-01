@@ -1,7 +1,6 @@
 # Endwalker
 * [Dragonsong's Reprise - DSR](https://github.com/PunishXIV/Splatoon/tree/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise)
-   * <details>
-<summary>Phases</summary>
+   * <details><summary>Phases</summary>
 0.general Fight Triggers
 Phase 1 - Vault Knights
 Phase 2 - Thordan
