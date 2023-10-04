@@ -5,7 +5,7 @@
 * [Storm's Crown (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20Barbariccia.md)
 * [Mount Ordeals (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20Mount%20Ordeals.md)
 * [The Voidcast Dais (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20The%20Voidcast%20Dais.md)
-* The Abyssal Fracture (Extreme) : **Release in 6.5**
+* The Abyssal Fracture (Extreme)
 
 ## Unreal
 * [Ultima's Bane (Unreal)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Unreal%20-%20Ultima's%20Bane.md)
