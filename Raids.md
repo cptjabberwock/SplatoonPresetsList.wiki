@@ -30,6 +30,7 @@
 * [E12S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E12S.md) : Made with Unsync mode so later mechanics may be absent
    * Contain BLUE Mage Specific presets (deactivate normal presets as indicated in the github)
 ### Eden Normal
+* [E2N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E2N.md)
 * [E11N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E11N.md)
 # Heavensward
 ### Alexander Savage
