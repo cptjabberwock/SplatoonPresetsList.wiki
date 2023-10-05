@@ -1,5 +1,5 @@
 ### EN
-* [Limiana](https://github.com/PunishXIV/Splatoon/tree/main/Presets)
+* [Limiana](https://github.com/PunishXIV/Splatoon/tree/main/Presets) (Official Puni.sh Repo)
 * [Eclipse](https://github.com/Ksirashi/Presets)
 * [Guy](https://github.com/LeChuckXIV/xivstuff/tree/main/Splatoon)
 * [Kit](https://github.com/adamchris1992/ffxivsplat/tree/main/Presets)
