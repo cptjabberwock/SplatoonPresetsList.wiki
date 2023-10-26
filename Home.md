@@ -19,6 +19,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by Aw
 
 ***
 ### Changelog
+* 05/10/2023 : Added Punish Presets links for The Abyssal Fracture (Extreme) & Thordan (Unreal)
 * 01/09/2023 : Added Stygimoloch Lord's Balls, DevastatingBolt and 1111-tonze Swing to (Delubrum Reginae Savage)
 * 27/08/2023 : Added Trinity Avowed's Arsenal and Gleaming Arrows mechanic to (Delubrum Reginae Savage)
 * 26/08/2023 : Added Both Bozja & Zadnor presets for Critical engagements and some Rank V mobs detection (because they are in the way and slap hard)
