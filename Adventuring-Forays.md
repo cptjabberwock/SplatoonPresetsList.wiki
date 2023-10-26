@@ -1,6 +1,6 @@
 # Shadowbringer (Bozja)
 ## Bozja Southern Front
-* [Bozja Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Bozja%20CE.md) : 2/15 WIP
+* [Bozja Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Bozja%20CE.md) : 3/15 WIP
 * [Bozja CE & Misc (@Cpt_Jabberwock)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Discord%20made%20presets/Bozja/Bozja%20CE%20%26%20Misc.md)
    * Proximity Detection for Riders and Dolls in Z3
    * Vigil for the Lost is entirely telegraphed natively
