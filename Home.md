@@ -23,6 +23,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
    * DRS : Added Stygimoloch Warrior (Duel) to test on next duel but should be good
    * DRS : Added Feral Howl knockback line to Dahu
    * DRS : Added Trinity Seeker WIP The Gaze and Growing AOE work perfectly, but the Merciful Fourfold needs some work on timing
+   * DRS : Added Trinity Seeker WIP Baleful Firestorm (Dashes) and both Hide and Knockback for Baleful Blade
 * 05/10/2023 : Added Punish Presets links for The Abyssal Fracture (Extreme) & Thordan (Unreal)
 * 01/09/2023 : Added Stygimoloch Lord's Balls, DevastatingBolt and 1111-tonze Swing to (Delubrum Reginae Savage)
 * 27/08/2023 : Added Trinity Avowed's Arsenal and Gleaming Arrows mechanic to (Delubrum Reginae Savage)
