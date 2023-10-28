@@ -19,7 +19,8 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
-* 28/10/2023 : DRS : Added Stygimoloch Warrior (Duel) to test on next duel but should be good
+* 28/10/2023 : Some work on Delubrum Reginae (Savage)
+   * DRS : Added Stygimoloch Warrior (Duel) to test on next duel but should be good
    * DRS : Added Feral Howl knockback line to Dahu
    * DRS : Added Trinity Seeker WIP The Gaze and Growing AOE work perfectly, but the Merciful Fourfold needs some work on timing
 * 05/10/2023 : Added Punish Presets links for The Abyssal Fracture (Extreme) & Thordan (Unreal)
