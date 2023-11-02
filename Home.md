@@ -19,6 +19,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
+* 02/11/2023 : Added Another Aloalo Island from Punish
 * 28/10/2023 : Some work on Delubrum Reginae (Savage)
    * DRS : Added Stygimoloch Warrior (Duel) to test on next duel but should be good
    * DRS : Added Feral Howl knockback line to Dahu
