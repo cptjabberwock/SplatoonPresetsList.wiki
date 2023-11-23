@@ -10,9 +10,9 @@
        * [Phase 4 - Eyes](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%204%20-%20Eyes.md)
        * [Phase 5 - Alternative Timeline Thordan](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%205%20-%20Alternative%20timeline%20Thordan.md)
        * [Phase 6 - Nidhogg & Hraesvelgr](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%206%20-%20Nidhogg%20and%20Hraesvelgr.md)
+          * [(Script) Mark everyone with 1-4 in Red or Blue depending on if Doom or No Doom](https://gist.github.com/Enthusiastus/b318566a3d95261d2a46e0e8f1657f4b) by Enthusiastus
        * [Phase 7 - Dragon-king Thordan](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%207%20-%20Dragon-king%20Thordan.md)
        * [(Script) Ascalon's Mercy Cleaves](https://gist.github.com/Enthusiastus/c28586345023266d87186bcc5b5dc4e9) by Enthusiastus
-       * [(Script) Mark everyone with 1-4 in Red or Blue depending on if Doom or No Doom](https://gist.github.com/Enthusiastus/b318566a3d95261d2a46e0e8f1657f4b) by Enthusiastus
      </details>
 * [The Omega Protocol - TOP](https://github.com/PunishXIV/Splatoon/tree/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol)
    * <details>
