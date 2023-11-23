@@ -12,6 +12,7 @@
        * [Phase 6 - Nidhogg & Hraesvelgr](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%206%20-%20Nidhogg%20and%20Hraesvelgr.md)
        * [Phase 7 - Dragon-king Thordan](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%207%20-%20Dragon-king%20Thordan.md)
        * [Ascalon's Mercy Cleaves Script](https://gist.github.com/Enthusiastus/c28586345023266d87186bcc5b5dc4e9) by Enthusiastus
+       * [Mark everyone with 1-4 in Red or Blue depending on if Doom or No Doom](https://gist.github.com/Enthusiastus/b318566a3d95261d2a46e0e8f1657f4b) by Enthusiastus
      </details>
 * [The Omega Protocol - TOP](https://github.com/PunishXIV/Splatoon/tree/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol)
    * <details>
