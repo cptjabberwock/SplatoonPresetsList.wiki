@@ -10,7 +10,7 @@
 * [Alliance Raids](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Alliance-Raids)
 * [Dungeons](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Dungeons)
 * [Deep Dungeons](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Deep-Dungeons)
-* [Field Operations (Eureka/Bozja)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Adventuring-Forays)
+* [Field Operations (Eureka/Bozja)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Field-Operations)
 * [Side Activities (Island & Diadem)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Side-Activities-(Island-Sanctuary-&-Diadem))
 # General
 * [Misc and others](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Misc-and-others)
