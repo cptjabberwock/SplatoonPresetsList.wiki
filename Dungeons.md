@@ -11,6 +11,7 @@
 * [89 - The Aitiascope](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Aitiascope.md) : Boss 1, 2 & 3
 * [85 - Vanaspati](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Vanaspati.md) : Boss 1
 * [83 - The Tower of Babil](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Tower%20of%20Babil.md) : Boss 1, 2 & 3
+* [81 - The Tower of Zot](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Towed%20of%20Zot.md) : Boss 1 & 2
 
 # Shadowbringer
 * [79 - Mt. Gulg](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Mt.%20Gulg.md) : Boss 1, 2 & 3 (and miniboss before Boss 3)
