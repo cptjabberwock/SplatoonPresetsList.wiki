@@ -8,6 +8,7 @@
 * [The Abyssal Fracture (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20Abyssal%20Fracture.md)
    * [The Abyssal Fracture (Extreme) (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/EW/Zeromus%20(Extreme).md)
    * [The Abyssal Fracture (Normal) (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/EW/Zeromus%20(Normal).md)
+* The Gilded Araya (@kit & @uri)
 
 ## Unreal
 * [Ultima's Bane (Unreal)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Unreal%20-%20Ultima's%20Bane.md)
