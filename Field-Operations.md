@@ -41,7 +41,7 @@
        * Display the route to Horus & Arch Angra Mainyu
        * Display the route to Louhi
      </details>
-* [(JP) Pyros (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/3.Pyros%20(translated).mdd)
+* [(JP) Pyros (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/3.Pyros%20(translated).md)
    * <details>
       <summary>Features</summary>
 
