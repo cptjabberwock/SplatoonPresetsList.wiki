@@ -1,1 +1,1 @@
-Please use the [official repo](https://love.puni.sh/ment.json) and send issues with Splatoon on its own [Repository](https://github.com/PunishXIV/Splatoon)
+Please use the [official repo](https://love.puni.sh/ment.json) and send issues with Splatoon on its own channel in the discord
