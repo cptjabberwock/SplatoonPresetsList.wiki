@@ -9,8 +9,6 @@ This Wiki is made with the intent to regroup in one place all presets available 
 
 ## Attention! Please do not blindly import all presets. Some presets can repeat what they do in different manner. Please read and decide whether you need something first.
 
-You can also visit [Nonu's website](https://rentry.co/Splatoon_Presets) if you prefer his format.
-
 ### Tools to make help presets
 * [A Realm Recorded](https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json) : plugin for Dalamud to record any duty to look at in an Inn
 * [TriggerEvent](https://github.com/xpdota/event-trigger) : Addon for ACT that has a lot of features but specificly, an game map showing triggers and effect happening a fight
