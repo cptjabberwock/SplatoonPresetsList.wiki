@@ -70,4 +70,4 @@ For the second, there needs to be a line break after the summary
 </details>
 
 ***
-{\color{red}Red}
+$${\color{red}Red}$$
