@@ -77,7 +77,10 @@ For the second, there needs to be a line break after the summary
 ```
 ![187836098-ae7589a5-8cec-4462-ada7-cf173625c5dd](https://github.com/cptjabberwock/SplatoonPresetsList/assets/35723546/c5cfd437-bbce-46a5-ae2d-8180399aa621)
 
-2.LATEX. Works on ".md" but put the text central
+2.LATEX. Works on ".md"
+
+$This for left aligned
+$$ to center
 
 ```$${\color{red}Red}$$```
 $${\color{red}Red}$$
