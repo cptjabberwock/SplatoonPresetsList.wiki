@@ -68,3 +68,6 @@ For the second, there needs to be a line break after the summary
 
   ![img](https://fakeimg.pl/200)
 </details>
+
+***
+$${\color{red}Red}$$
