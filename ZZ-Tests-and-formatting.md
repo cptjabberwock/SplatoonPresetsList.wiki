@@ -70,4 +70,5 @@ For the second, there needs to be a line break after the summary
 </details>
 
 ***
+## Coloring Text
 $${\color{red}Red}$$
