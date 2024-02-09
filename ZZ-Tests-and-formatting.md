@@ -85,8 +85,8 @@ For the second, there needs to be a line break after the summary
 
 ``` \space ``` to make spaces
 
-```${\textsf \color{red}Red}$```
-${\sf \color{red}Red}$
+```${\textsf {\color{red}Red}}$```
+${\textsf \color{red}Red}$
 
 ```${\sf \color{red}Red}$```
 ${\sf \color{red}Red}$
