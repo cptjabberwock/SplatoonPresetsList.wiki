@@ -78,7 +78,35 @@ For the second, there needs to be a line break after the summary
 ![187836098-ae7589a5-8cec-4462-ada7-cf173625c5dd](https://github.com/cptjabberwock/SplatoonPresetsList/assets/35723546/c5cfd437-bbce-46a5-ae2d-8180399aa621)
 
 2.Works on ".md" but put the text central
-```
+
+```$${\color{red}Red}$$```
 $${\color{red}Red}$$
+
+```$${\color{green}Green}$$```
+$${\color{green}Green}$$
+
+```$${\color{lightgreen}Light \space Green}$$```
+$${\color{lightgreen}Light \space Green}$$
+
+```$${\color{blue}Blue}$$```
+$${\color{blue}Blue}$$
+
+```$${\color{lightblue}Light \space Blue}$$```
+$${\color{lightblue}Light \space Blue}$$
+
+```$${\color{black}Black}$$```
+$${\color{black}Black}$$
+
+```$${\color{white}White}$$```
+$${\color{white}White}$$
+
+```$${\color{yellow}Yellow}$$```
+$${\color{yellow}Yellow}$$
+
+```$${\color{orange}Orange}$$```
+$${\color{orange}Orange}$$
+
+More than one color
 ```
-$${\color{red}Red}$$
+$${\color{red}Welcome \space \color{lightblue}To \space \color{orange}Stackoverflow}$$
+```
