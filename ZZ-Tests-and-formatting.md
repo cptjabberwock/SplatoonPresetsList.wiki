@@ -80,7 +80,9 @@ For the second, there needs to be a line break after the summary
 2.LATEX. Works on ".md"
 
 ```$This for left aligned$```
+
 ```$$ to center and italized$$```
+
 ``` \space ``` to make spaces
 
 ```$${\color{red}Red}$$```
