@@ -9,6 +9,7 @@
 * [90 - Smileton](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Smileton.md) : Boss 1, 2 & 3
 * [90 - The Dead Ends](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Dead%20Ends.md) : Boss 1, 2 & 3
 * [89 - The Aitiascope](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Aitiascope.md) : Boss 1, 2 & 3
+* [87 - Ktisis Hyperboreia](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Ktisis%20Hyperboreia.md) : Boss 1, 2 & 3
 * [85 - Vanaspati](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/Vanaspati.md) : Boss 1
 * [83 - The Tower of Babil](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Tower%20of%20Babil.md) : Boss 1, 2 & 3
 * [81 - The Tower of Zot](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Towed%20of%20Zot.md) : Boss 1 & 2
@@ -16,9 +17,9 @@
 # Shadowbringer
 * [79 - Mt. Gulg](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Mt.%20Gulg.md) : Boss 1, 2 & 3 (and miniboss before Boss 3)
 * [77 - Malikah's Well](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Malikah's%20Well.md) : Boss 2 & 3
-* [71 - Holminster Switch](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Holminster%20Switch.md) : Boss 3
 * [75 - Qitana Ravel](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Qitana%20Ravel.md) : Boss 1, 2 & 3
 * [73 - Dohn Mheg](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Dohn%20Mheg.md) : Boss 3
+* [71 - Holminster Switch](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Holminster%20Switch.md) : Boss 3
 
 # Stormblood
 * [61 - The Sirensong Sea](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Stormblood/the%20Sirensong%20Sea.md) : Boss 3
