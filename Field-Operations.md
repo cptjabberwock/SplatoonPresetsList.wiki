@@ -11,7 +11,7 @@
 * [Zadnor CE & Misc (@Cpt_Jabberwock)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Zadnor%20CE%20%26%20Misc.md)
    * Sight Detection for Zadnor Golems in Z3
 ***
-* [Bozja Duels](https://github.com/sourpuh/SplatoonPresets/blob/main/Duels.md) : Sartauvoir un BSF and all 3 in Zadnor (to test)
+* [Bozja Duels](https://github.com/sourpuh/SplatoonPresets/blob/main/Duels.md) : Sartauvoir in BSF and all 3 in Zadnor (to test)
 ***
 ## Raids
 * [Castrum Lacus Litore](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Castrum%20Lacus%20Litore.md)
