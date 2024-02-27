@@ -3,7 +3,7 @@
 
 # Heavensward
 * [The Diadem](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Heavensward%20conent/Diadem.md)
-* [(JP) The Diadem (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/JP%20presets%20translated/The-Diadem%20(translated).md)
+* [(JP) The Diadem (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/The-Diadem%20(translated).md)
    * <details>
       <summary>Features</summary>
 
