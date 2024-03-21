@@ -13,7 +13,7 @@
 ***
 * [Bozja Duels](https://github.com/sourpuh/SplatoonPresets/blob/main/Duels.md) : Sartauvoir in BSF and all 3 in Zadnor (to test)
    * <details>
-      <summary>[Bozja Duels](https://github.com/sourpuh/SplatoonPresets/blob/main/Duels.md)</summary>
+      <summary> [Bozja Duels](https://github.com/sourpuh/SplatoonPresets/blob/main/Duels.md) </summary>
 
        * Display the name of the NM triggered by the monsters
        * Display and tether you to the nearby fairy when in range
