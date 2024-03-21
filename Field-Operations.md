@@ -15,10 +15,10 @@
  * <details>
    <summary>Duels available</summary>
 
-* Sartauvoir (BSF 3)
-* Dabog (Zadnor 1)
-* Menenius (Zadnor 2)
-* Lyon (Zadnor 3)
+   * Sartauvoir (BSF 3)
+   * Dabog (Zadnor 1)
+   * Menenius (Zadnor 2)
+   * Lyon (Zadnor 3)
    </details>
 ***
 ## Raids
