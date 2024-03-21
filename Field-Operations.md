@@ -12,14 +12,15 @@
    * Sight Detection for Zadnor Golems in Z3
 ***
 * [Bozja Duels](https://github.com/sourpuh/SplatoonPresets/blob/main/Duels.md) : Sartauvoir in BSF and all 3 in Zadnor (to test)
- * <details>
-   <summary>Duels available</summary>
+  * <details>
+    <summary>Duels available</summary>
 
-   * Sartauvoir (BSF 3)
-   * Dabog (Zadnor 1)
-   * Menenius (Zadnor 2)
-   * Lyon (Zadnor 3)
-   </details>
+    * Sartauvoir (BSF 3)
+    * Dabog (Zadnor 1)
+    * Menenius (Zadnor 2)
+    * Lyon (Zadnor 3)
+    </details>
+
 ***
 ## Raids
 * [Castrum Lacus Litore](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Castrum%20Lacus%20Litore.md)
