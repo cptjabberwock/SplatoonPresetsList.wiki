@@ -12,6 +12,13 @@
    * Sight Detection for Zadnor Golems in Z3
 ***
 * [Bozja Duels](https://github.com/sourpuh/SplatoonPresets/blob/main/Duels.md) : Sartauvoir in BSF and all 3 in Zadnor (to test)
+   * <details>
+      <summary>[Bozja Duels](https://github.com/sourpuh/SplatoonPresets/blob/main/Duels.md)</summary>
+
+       * Display the name of the NM triggered by the monsters
+       * Display and tether you to the nearby fairy when in range
+       * Display the detection range of sleeping Flame Voidragons (due to the uneven ground, the radius is a little larger: 13m + hitbox of sleeping dragons)
+     </details>
 ***
 ## Raids
 * [Castrum Lacus Litore](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Castrum%20Lacus%20Litore.md)
