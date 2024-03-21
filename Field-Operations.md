@@ -67,7 +67,6 @@
        * Display the name of the NM triggered by the monsters
        * Display and tether you to the nearby fairy when in range
      </details>
-
 ***
 ### Untranslated Presets
 * (JP) [Anemos](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/Eureka/1.Anemos.md)
