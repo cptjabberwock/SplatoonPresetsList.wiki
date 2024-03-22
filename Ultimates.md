@@ -14,6 +14,7 @@
           * [(Script) Mark everyone with 1-4 in Red or Blue depending on if Doom or No Doom](https://gist.github.com/Enthusiastus/b318566a3d95261d2a46e0e8f1657f4b) by Enthusiastus
        * [Phase 7 - Dragon-king Thordan](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%207%20-%20Dragon-king%20Thordan.md)
      </details>
+  * Dragonsong's Reprise - DSR (JP Translated) : Placeholder
 * [The Omega Protocol - TOP](https://github.com/PunishXIV/Splatoon/tree/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol)
    * <details>
        <summary>Phases</summary>
@@ -35,5 +36,7 @@
 # Stormblood
 * [The Unending Coil of Bahamut - UCoB](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Duties/Ultimate%20-%20The%20Unending%20Coil%20of%20Bahamud.md)
    * [Nael Phase Callouts](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Ultimates/UCoB.md)
+  * The Unending Coil of Bahamut - UCoB (JP Translated) : Placeholder
 * [The Weapon's Refrain - UWU](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Duties/Ultimate%20-%20The%20Weapon's%20Refrain.md)
+  * The Weapon's Refrain - UWU (JP Translated) : Placeholder
 
