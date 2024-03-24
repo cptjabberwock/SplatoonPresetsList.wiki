@@ -8,6 +8,8 @@
 * BubblegumPrincess
 * Saulchar
 * Whysosirius
+* Enthusiastus
+* SourP
 
 ### JP
 * [Ungeho](https://github.com/ungeho/MyDalamudPresets/tree/main/splatoon)
