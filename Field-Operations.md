@@ -48,6 +48,7 @@
 * [The Dalriada (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Dalriada.md)
    * 4th Legion, Orbs, Diablo Armament (need to check this preset)
 
+***
 # Stormblood (Eureka)
 ## Eureka
 * [Eureka Chests locations + Sleeping Enemies Radius + Ovni Dispel Helper](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Eureka%20Bunny%20Chests%20Locations.md)
