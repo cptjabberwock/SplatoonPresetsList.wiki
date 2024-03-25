@@ -23,6 +23,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 * 24/02/2024 : Added Bozja - Duels by SourP (BSF 3 & Zadnor 1-2-3)
 * 14/02/2024 : Added Dungeon "87 - Ktisis Hyperboreia" by Eclipse & Added Raid Omega - O11N - Larboard & Starboard by buddiman
 * 11/02/2024 : Added Boss 3 of "75 - Qitana Ravel" & fixed position of "71 - Holminster Switch"
+* 18/01/2024 : Added Trial "The Gilded Araya" by Kit & Uri
 * 11/01/2024 : Added Dungeon "81 - The Tower of Zot" by Eclipse
 * 23/11/2023 : Added Ultimate (DSR) Script "Doom or No Doom" by Enthusiastus 
 * 20/11/2023 : Link to Another Aloalo Island Criterion presets fixed
@@ -33,6 +34,8 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
    * DRS : Added Trinity Seeker WIP The Gaze and Growing AOE work perfectly, but the Merciful Fourfold needs some work on timing
    * DRS : Added Trinity Seeker WIP Baleful Firestorm (Dashes) and both Hide and Knockback for Baleful Blade
 * 05/10/2023 : Added Punish Presets links for The Abyssal Fracture (Extreme) & Thordan (Unreal)
+   * Added Alliance Raid "Tower at Paradigm Breach" by Kit
+* 04/10/2023 : Added Alliance Raid "Thaleia" by Kit
 * 01/09/2023 : Added Stygimoloch Lord's Balls, Devastating Bolt and 1111-tonze Swing to (Delubrum Reginae Savage)
 * 27/08/2023 : Added Trinity Avowed's Arsenal and Gleaming Arrows mechanic to (Delubrum Reginae Savage)
 * 26/08/2023 : Added Bozja & Zadnor CE presets (WIP) & some misc Rank V to evade)
