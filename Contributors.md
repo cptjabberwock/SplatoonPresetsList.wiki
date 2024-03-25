@@ -10,6 +10,7 @@
 * Whysosirius
 * Enthusiastus
 * SourP
+* buddiman
 
 ### JP
 * [Ungeho](https://github.com/ungeho/MyDalamudPresets/tree/main/splatoon)
