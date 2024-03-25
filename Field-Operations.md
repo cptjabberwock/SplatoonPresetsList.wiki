@@ -61,7 +61,16 @@
 ***
 # Stormblood (Eureka)
 ## Eureka
-* [Eureka Chests locations + Sleeping Enemies Radius + Ovni Dispel Helper](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Eureka%20Bunny%20Chests%20Locations.md)
+* [Eureka Bunny Chests + Misc](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Eureka%20Bunny%20Chests%20Locations.md)
+   * <details>
+      <summary>Features</summary>
+
+       * Pagos Bunny Chests (Check each position)
+       * Pyros Bunny Chests (Check each position)
+       * Hydatos Bunny Chests (Check each position)
+       * Sleeping Dragons Radius
+       * Ovni Dispel Helper
+     </details>
 * [(JP) Anemos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/1.Anemos%20(translated).md)
    * <details>
       <summary>Features</summary>
