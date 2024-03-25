@@ -17,24 +17,28 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
-* 14/02/2024 : Added "87 - Ktisis Hyperboreia"
-* 11/02/2024 : Added Boss 3 of "75 - Qitana Ravel"
-* 11/01/2024 : Added "81 - The Tower of Zot"
+* 22/03/2024 : Added Ultimate Placeholders for JP presets Translations
+* 24/02/2024 : Added Bozja - Duels by SourP (BSF 3 & Zadnor 1-2-3)
+* 14/02/2024 : Added Dungeon "87 - Ktisis Hyperboreia" by Eclipse
+* 11/02/2024 : Added Boss 3 of "75 - Qitana Ravel" & fixed position of "71 - Holminster Switch"
+* 11/01/2024 : Added Dungeon "81 - The Tower of Zot" by Eclipse
+* 23/11/2023 : Added Ultimate (DSR) Script "Doom or No Doom" by Enthusiastus 
 * 20/11/2023 : Link to Another Aloalo Island Criterion presets fixed
-* 02/11/2023 : Added Another Aloalo Island from Punish
+* 02/11/2023 : Added Criterion "Another Aloalo Island" from Punish
 * 28/10/2023 : Some work on Delubrum Reginae (Savage)
    * DRS : Added Stygimoloch Warrior (Duel) to test on next duel but should be good
    * DRS : Added Feral Howl knockback line to Dahu
    * DRS : Added Trinity Seeker WIP The Gaze and Growing AOE work perfectly, but the Merciful Fourfold needs some work on timing
    * DRS : Added Trinity Seeker WIP Baleful Firestorm (Dashes) and both Hide and Knockback for Baleful Blade
 * 05/10/2023 : Added Punish Presets links for The Abyssal Fracture (Extreme) & Thordan (Unreal)
-* 01/09/2023 : Added Stygimoloch Lord's Balls, DevastatingBolt and 1111-tonze Swing to (Delubrum Reginae Savage)
+* 01/09/2023 : Added Stygimoloch Lord's Balls, Devastating Bolt and 1111-tonze Swing to (Delubrum Reginae Savage)
 * 27/08/2023 : Added Trinity Avowed's Arsenal and Gleaming Arrows mechanic to (Delubrum Reginae Savage)
-* 26/08/2023 : Added Both Bozja & Zadnor presets for Critical engagements and some Rank V mobs detection (because they are in the way and slap hard)
-* 11/08/2023 : Deep Dungeons Traps Names when using Sight Pom
-* 07/08/2023 : Deep Dungeons translation full release (PotD, HoH & EO)
-* 04/08/2023 : Delubrum Reginae Normal Tweaks and additions
-* 03/08/2023 : Diadem and Eureka presets from Ungeho (JP) translated in the wiki (can be imported fully translated)
-* 03/08/2023 : 85 - Vanaspati added 
-* 02/08/2023 - Dungeon "61 - The Sirensong Sea" added, Bozja - Castrum Lacus Litore added
+* 26/08/2023 : Added Bozja & Zadnor CE presets (WIP) & some misc Rank V to evade)
+* 11/08/2023 : Added Deep Dungeons Traps Names when using Sight Pom
+* 07/08/2023 : Added Deep Dungeons (PotD, HoH & EO) presets translated from Ungeho (JP)
+* 04/08/2023 : Added Bozja - Delubrum Reginae Normal Tweaks and additions
+* 03/08/2023 : Added Diadem and Eureka presets translated from Ungeho (JP)
+* 03/08/2023 : Added Dungeon "85 - Vanaspati" by Eclipse
+* 02/08/2023 : Added Dungeon "61 - The Sirensong Sea" by Eclipse
+   * Added Bozja - Castrum Lacus Litore by Alderan
 * 27/07/2023 - Initial Release
