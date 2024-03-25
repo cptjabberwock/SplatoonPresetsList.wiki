@@ -20,7 +20,6 @@
     * Lyon (Zadnor 3)
     </details>
 ***
-
 ## Raids
 * [Castrum Lacus Litore](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Castrum%20Lacus%20Litore.md)
 * [Delubrum Reginae (Normal)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Delubrum%20Reginae%20(Normal).md)
