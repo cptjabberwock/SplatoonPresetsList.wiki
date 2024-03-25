@@ -17,6 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
+* 24/03/2024 : Added Contributor SourP
 * 22/03/2024 : Added Ultimate Placeholders for JP presets Translations
 * 24/02/2024 : Added Bozja - Duels by SourP (BSF 3 & Zadnor 1-2-3)
 * 14/02/2024 : Added Dungeon "87 - Ktisis Hyperboreia" by Eclipse
