@@ -17,6 +17,9 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
+* 14/02/2024 : Added "87 - Ktisis Hyperboreia"
+* 11/02/2024 : Added Boss 3 of "75 - Qitana Ravel"
+* 11/01/2024 : Added "81 - The Tower of Zot"
 * 20/11/2023 : Link to Another Aloalo Island Criterion presets fixed
 * 02/11/2023 : Added Another Aloalo Island from Punish
 * 28/10/2023 : Some work on Delubrum Reginae (Savage)
