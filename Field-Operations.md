@@ -27,6 +27,18 @@
 * [Delubrum Reginae (Normal)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Delubrum%20Reginae%20(Normal).md)
    * [The Queen Chess](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/The%20Queen%20(Normal).md)
 * [Delubrum Reginae (Savage)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Delubrum%20Reginae%20(Savage).md) : WIP
+  * <details>
+    <summary>Features</summary>
+
+    * Trinity Seeker (WIP but has Growing AOE, Gaze and Dashes, as well as both Baleful Blades (knockback & Hide behind barricade)
+    * DUEL - Stygimoloch Warrior (Done but needs testing)
+    * Dahu (Done)
+    * Queen's Guard (WIP)
+    * Bozja Phantom (WIP, but I don't know what to really do here because its just following the RL directions)
+    * Trinity Avowed (WIP, Should be easy enough, but the problem rise when you take the Elemental Brand into account)
+    * Stygimolock Lord (Nearly done, I need to do the thunder AOE that you drop off and the Randomly Targeted Meteor Dive
+    * The Queen (WIP, Superchess will be hard to do without Scripts I think)
+    </details>
 * [The Dalriada (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Dalriada.md)
    * 4th Legion, Orbs, Diablo Armament (need to check this preset)
 
