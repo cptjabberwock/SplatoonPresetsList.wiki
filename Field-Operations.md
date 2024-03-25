@@ -22,7 +22,7 @@
 ## Raids
 * [Castrum Lacus Litore](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Castrum%20Lacus%20Litore.md)
   * <details>
-    <summary>Duels available</summary>
+    <summary>Features</summary>
 
     * Entrance Boss Top (Brionac) :
     * Entrance Boss Bot (4th Legion Helldiver) : 
