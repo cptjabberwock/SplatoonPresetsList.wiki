@@ -34,9 +34,9 @@
     * Bozja Phantom (WIP, but I don't know what to really do here because its just following the RL directions)
     * Trinity Avowed (WIP)
     * The Queen (WIP)
+      * [The Queen Chess](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/The%20Queen%20(Normal).md) : Beck & Call, Squares to move
     </details>
-   * [The Queen Chess](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/The%20Queen%20(Normal).md)
-     * Beck & Call, Squares to move
+   
 * [Delubrum Reginae (Savage)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Delubrum%20Reginae%20(Savage).md) : WIP
   * <details>
     <summary>Features</summary>
