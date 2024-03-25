@@ -21,6 +21,15 @@
     </details>
 ## Raids
 * [Castrum Lacus Litore](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Castrum%20Lacus%20Litore.md)
+  * <details>
+    <summary>Duels available</summary>
+
+    * Entrance Boss Top (Brionac) :
+    * Entrance Boss Bot (4th Legion Helldiver) : 
+    * Prisoners/Locks Guardians : 
+    * Adremmelech : 
+    * Dawon & Lyon : 
+    </details>
 * [Delubrum Reginae (Normal)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Delubrum%20Reginae%20(Normal).md)
   * <details>
     <summary>Features</summary>
