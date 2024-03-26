@@ -42,7 +42,7 @@
     * The Queen (WIP)
       * [The Queen Chess](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/The%20Queen%20(Normal).md) : Beck & Call, Squares to move
     </details>
-* [Delubrum Reginae (Savage)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Delubrum%20Reginae%20(Savage).md) : WIP
+* [Delubrum Reginae (Savage)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Delubrum%20Reginae%20(Savage).md)
   * <details>
     <summary>Features</summary>
 
