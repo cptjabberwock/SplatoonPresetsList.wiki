@@ -22,6 +22,7 @@
 * [71 - Holminster Switch](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Shadowbringers/Holminster%20Switch.md) : Boss 3
 
 # Stormblood
+* [70 - The Burn](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Stormblood/The%20Burn.md) : Boss 3
 * [61 - The Sirensong Sea](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Stormblood/the%20Sirensong%20Sea.md) : Boss 3
 
 # Heavensward
