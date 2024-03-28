@@ -32,4 +32,5 @@
 * (JP) Eureka Orthos [Mobs](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Eureka-Orthos-Mobs.md) & [Radar](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Eureka-Orthos-Radar.md)
 ***
 ### Other Plugins you may use for Deep Dungeons
+* [OfDungeonsDeep (DeeperDeepDungeonDex)](https://github.com/NotNite/OfDungeonsDeep)
 * [Necrolens](https://github.com/Jukkales/NecroLens)
