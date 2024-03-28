@@ -7,9 +7,11 @@
    * <details>
       <summary>Features</summary>
 
-       * Show nodes and routes for skill point farming (MIN & FSH)
+       * Show nodes and routes for Ishgard Restoration points farming (MIN & FSH)
        * MIN
           * Guideline for using High-Cordial and Cordial (HQ)
+       * BTN
+          * **Needs to be done**
        * FSH
           * Red Spot : Bait: Diadem Red Balloon (Umbral Levin weather for the Rare catch)
           * Yellow Spot : Bait: Diadem Balloon Bug (Umbral Tempest weather for the Rare catch)
