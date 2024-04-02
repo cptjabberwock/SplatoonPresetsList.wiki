@@ -17,6 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
+* 02/04/2024 : Ultimates : Formatting
 * 27/03/2024 : Added Dungeon "70 - The Burn" by Kit
   * Changed Deep Dungeons plugin recommendation (DDH -> PP)
 * 25/03/2024 : Added Contributor buddiman
