@@ -26,11 +26,6 @@
 ***
 * [All DD Trap Names](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Deep%20Dungeons/Deep%20Dungeons%20Trap%20Names.md) : After using a Pomander of Sight so you may use them to your advantage
 ***
-### Untranslated Presets
-* (JP) Palace of the Dead [Mobs](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Palace-of-The-Dead-Mobs.md) & [Radar](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Palace-of-The-Dead-Radar.md)
-* (JP) Heaven-on-High [Mobs](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Heaven-on-High-Mobs.md) & [Radar](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Heaven-on-High-Radar.md)
-* (JP) Eureka Orthos [Mobs](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Eureka-Orthos-Mobs.md) & [Radar](https://github.com/ungeho/MyDalamudPresets/blob/main/splatoon/DeepDungeon/Eureka-Orthos-Radar.md)
-***
 ### Other Plugins you may use for Deep Dungeons
 * [OfDungeonsDeep (DeeperDeepDungeonDex)](https://github.com/NotNite/OfDungeonsDeep)
 * [Necrolens](https://github.com/Jukkales/NecroLens)
