@@ -9,7 +9,7 @@
 * Saulchar
 * Whysosirius
 * Enthusiastus
-* SourP
+* [SourP](https://github.com/sourpuh/SplatoonPresets)
 * [buddiman](https://github.com/buddiman/SplatoonPresets)
 
 ### JP
