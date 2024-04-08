@@ -17,5 +17,7 @@
 * [AkiyoSama](https://github.com/AkiyoKusai)
 * [Yao](https://yaonote.com/)
 
+### CN
+* [MisaUo](https://github.com/MisaUo/SplatoonPresets) Looking over the presets
 
 
