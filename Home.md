@@ -17,7 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
-* 25/04/2024 : Added Dungeons Copperbell Mines, Doma Castle, A6N, Orbonne Monastery by buddiman
+* 25/04/2024 : Added Dungeons Copperbell Mines, Doma Castle by buddiman
   * Added Raids A6N, Orbonne Monastery by buddiman
 * 02/04/2024 : Ultimates : Formatting
 * 27/03/2024 : Added Dungeon "70 - The Burn" by Kit
