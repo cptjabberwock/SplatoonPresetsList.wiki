@@ -23,6 +23,7 @@
 
 # Stormblood
 * [70 - The Burn](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/Stormblood/The%20Burn.md) : Boss 3
+* [67 - Doma Castle](https://github.com/buddiman/SplatoonPresets/blob/main/Dungeons/SB/Doma%20Castle.md) : Boss 1, 2 & 3
 * [61 - The Sirensong Sea](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Stormblood/the%20Sirensong%20Sea.md) : Boss 3
 
 # Heavensward
@@ -37,3 +38,4 @@
 * [50 - Castrum Meridianum](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Castrum%20Meridianum.md) : Boss 1
 * [38 - Cutter's Cry](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Dungeons/Cutters%20Cry.md) : Boss 2 & 3
 * [32 - Brayflox Longstop](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Dungeons/ARR/Brayflox%20Longstop.md) : Boss 3
+* [17 - Copperbell Mines](https://github.com/buddiman/SplatoonPresets/blob/main/Dungeons/ARR/Copperbell%20Mines.md) : Boss 2
