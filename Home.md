@@ -17,6 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
+* 28/04/2024 : Added The Hunt B-A-S Tethers by zeros
 * 25/04/2024 : Added Dungeons Copperbell Mines, Doma Castle by buddiman
   * Added Raids A6N, Orbonne Monastery by buddiman
 * 02/04/2024 : Ultimates : Formatting
