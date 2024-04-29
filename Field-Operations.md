@@ -71,14 +71,14 @@
        * Sleeping Dragons Radius
        * Ovni Dispel Helper
      </details>
-* [(JP) Anemos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/1.Anemos%20(translated).md)
+* [Anemos @Ungeho](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/1.Anemos%20(translated).md)
    * <details>
       <summary>Features</summary>
 
        * Display the name of the NM triggered by the monsters
        * Display and tether you to the nearby fairy when in range
      </details>
-* [(JP) Pagos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/2.Pagos%20(translated).md)
+* [Pagos @Ungeho](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/2.Pagos%20(translated).md)
    * <details>
       <summary>Features</summary>
 
@@ -90,7 +90,7 @@
        * Display the route to Horus & Arch Angra Mainyu
        * Display the route to Louhi
      </details>
-* [(JP) Pyros (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/3.Pyros%20(translated).md)
+* [Pyros @Ungeho](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/3.Pyros%20(translated).md)
    * <details>
       <summary>Features</summary>
 
@@ -98,7 +98,7 @@
        * Display and tether you to the nearby fairy when in range
        * Display the detection range of sleeping Flame Voidragons (due to the uneven ground, the radius is a little larger: 13m + hitbox of sleeping dragons)
      </details>
-* [(JP) Hydatos (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/4.Hydatos%20(translated).md)
+* [Hydatos @Ungeho](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/4.Hydatos%20(translated).md)
    * <details>
       <summary>Features</summary>
 
