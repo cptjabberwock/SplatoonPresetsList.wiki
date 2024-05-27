@@ -17,7 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
-* 27/05/2024 : Removed Hunts presets from Misc & Other to its dedicated page and added all presets from the Official Repository of Splatoon
+* 27/05/2024 : Removed Hunts presets from "Misc and others" to its dedicated page just under it and added all presets from the Official Repository of Splatoon
 * 30/04/2024 : Eureka Pagos/Pyros/Hydatos: Changed NM Triggers from NPC Name ID to Data ID
 * 29/04/2024 : Eureka Anemos: Changed NM Triggers from NPC Name ID to Data ID
 * 28/04/2024 : Added The Hunt B-A-S Tethers by zeros
