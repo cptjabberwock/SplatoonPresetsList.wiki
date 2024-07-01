@@ -1,4 +1,5 @@
 # Dawntrail
+
 ***
 # Endwalker
 ### Pandæmonium Savage
@@ -18,9 +19,11 @@
    * [LC Starting position & P3 Support Helper](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Raids/p12s.md)
    * [Caloric Theory Fire/Wind Text Characters](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/P12S%20Caloric%20Theory%20by%20Saulchar.md)
 * [Pandæmonium Savage Scripts](https://github.com/PunishXIV/Splatoon/tree/main/SplatoonScripts/Duties/Endwalker)
+
 ### Pandæmonium Normal
 * [P9N](https://github.com/Ksirashi/Presets/blob/main/Raids/Endwalker/P9%20Normal.md)
 * [P12N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Endwalker/P12N.md) : Tiles || Parthenos
+
 ***
 # Shadowbringers
 ### Eden Savage
@@ -33,16 +36,19 @@
 ### Eden Normal
 * [E2N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E2N.md)
 * [E11N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E11N.md)
+
 ***
 # Stormblood
 ### Omega Normal
 * [O11N](https://github.com/buddiman/SplatoonPresets/blob/main/Raids/Stormblood/O11N.md) : Starboard & Larboard Wave Cannon
+
 ***
 # Heavensward
 ### Alexander Savage
 * [A12S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Heavensward/A12S.md)
 ### Alexander Normal
 * [A6N](https://github.com/buddiman/SplatoonPresets/blob/main/Raids/Heavensward/A6N.md)
+
 ***
 # A Realm Reborn
 ### The Coils of Bahamut Normal
