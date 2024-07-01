@@ -12,12 +12,12 @@
 * [P7S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%207%20Savage.md)
 * P8S : [Part 1](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%208-1%20Savage.md) / [Part 2](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%208-2%20Savage.md)
 * [P9S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%209%20Savage.md)
-   * [Healer Stacks & Tank Spreads](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Raids/P9S.md)
+  * [Healer Stacks & Tank Spreads](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Raids/P9S.md)
 * [P10S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2010%20Savage.md)
 * [P11S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2011%20Savage.md)
 * P12S : [Part 1](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2012-1%20Savage.md) / [Part 2](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Pandaemonium%2012-2%20Savage.md)
-   * [LC Starting position & P3 Support Helper](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Raids/p12s.md)
-   * [Caloric Theory Fire/Wind Text Characters](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/P12S%20Caloric%20Theory%20by%20Saulchar.md)
+  * [LC Starting position & P3 Support Helper](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Raids/p12s.md)
+  * [Caloric Theory Fire/Wind Text Characters](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/P12S%20Caloric%20Theory%20by%20Saulchar.md)
 * [Pandæmonium Savage Scripts](https://github.com/PunishXIV/Splatoon/tree/main/SplatoonScripts/Duties/Endwalker)
 
 ### Pandæmonium Normal
