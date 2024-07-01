@@ -1,4 +1,5 @@
 # Dawntrail
+
 ***
 # Endwalker
 * [The Minstrel's Ballad: Zodiark's Fall](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20Zodiark.md)
@@ -17,6 +18,7 @@
 * [Containment Bay P1T6 (Unreal)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Unreal%20-%20Containment%20Bay%20P1T6.md)
 * [Containment Bay Z1T9 (Unreal)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Unreal%20-%20Containment%20Bay%20Z1T9.md)
 * [The Singularity Reactor (Unreal)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Unreal%20-%20The%20Singularity%20Reactor.md)
+
 ***
 # Shadowbringer
 * [The Minstrel's Ballad: Hades's Elegy](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ShB/Hades%20EX.md)
@@ -24,9 +26,11 @@
 * [The Dancing Plague (Extreme)
 ](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ShB/Titania%20EX.md)
    * Phantom Rune | Spirit of Wood | Spirit of Dew
+
 ***
 # Heavensward
 * [Thok ast Thok (Hard)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ARR/Thok%20ast%20Thok.md)
+
 ***
 # A Realm Reborn
 * [The Porta Decumana](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/ARR/The%20Porta%20Decumana.md)
