@@ -23,7 +23,6 @@
 ### Pandæmonium Normal
 * [P9N](https://github.com/Ksirashi/Presets/blob/main/Raids/Endwalker/P9%20Normal.md)
 * [P12N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Endwalker/P12N.md) : Tiles || Parthenos
-
 ***
 # Shadowbringers
 ### Eden Savage
@@ -36,19 +35,16 @@
 ### Eden Normal
 * [E2N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E2N.md)
 * [E11N](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Shadowbringers/E11N.md)
-
 ***
 # Stormblood
 ### Omega Normal
 * [O11N](https://github.com/buddiman/SplatoonPresets/blob/main/Raids/Stormblood/O11N.md) : Starboard & Larboard Wave Cannon
-
 ***
 # Heavensward
 ### Alexander Savage
 * [A12S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Heavensward/A12S.md)
 ### Alexander Normal
 * [A6N](https://github.com/buddiman/SplatoonPresets/blob/main/Raids/Heavensward/A6N.md)
-
 ***
 # A Realm Reborn
 ### The Coils of Bahamut Normal
