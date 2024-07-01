@@ -31,11 +31,11 @@
        * [Phase 5 - Dynamis Omega](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol/Phase%205%20-%20Dynamis%20Omega.md)
        * [Phase 6 - Alpha Omega](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol/Phase%206%20-%20Alpha%20Omega.md)
      </details>
-
+***
 # Shadowbringers
 ### The Epic of Alexander - TEA
 * [The Epic of Alexander (Punish)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Shadowbringers%20content/Duties/Ultimate%20-%20The%20Epic%20of%20Alexander.md)
-
+***
 # Stormblood
 ### The Unending Coil of Bahamut - UCoB
 * [The Unending Coil of Bahamut (Punish)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Duties/Ultimate%20-%20The%20Unending%20Coil%20of%20Bahamud.md)
