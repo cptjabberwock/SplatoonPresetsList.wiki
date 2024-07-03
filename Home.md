@@ -17,7 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
-*** 03/07/2024 : Release of Splatoon 3.5.1.0 for Dawntrail Release**
+** * 03/07/2024 : Release of Splatoon 3.5.1.0 for Dawntrail Release**
 **  * Many presets will probably need updates on Opacity and others due to the new rendering engine from @SourP**
 * 27/05/2024 : Removed Hunts presets from "Misc and others" to its dedicated page just under it and added all presets from the Official Repository of Splatoon
 * 30/04/2024 : Eureka Pagos/Pyros/Hydatos: Changed NM Triggers from NPC Name ID to Data ID
