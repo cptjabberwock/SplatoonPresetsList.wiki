@@ -13,6 +13,6 @@
 * [Field Operations (Eureka/Bozja)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Field-Operations)
 * [Side Activities (Island & Diadem)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Side-Activities-(Island-Sanctuary-&-Diadem))
 # General
-* [Misc and others](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Misc-and-others)
+* [General and Questing](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Misc-and-others)
 * [The Hunt](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/The-Hunt)
 * [Blue Mage](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Blue-Mage)
