@@ -18,7 +18,7 @@
 * Golden Saucer
    * [Anyway The Wind Blows](https://github.com/thakyZ/SPL_Presets)
 * Quests
-   * [Script] [Quest Highlighter](https://raw.githubusercontent.com/mkolassa/Splatoon/main/SplatoonScripts/Generic/QuestHighlighter.cs) : Tether yourself to NPCs with Quest Icons above their heads (and the purple/white lights for quest related actions in the world)
+   * [Script] [Quest Highlighter](https://raw.githubusercontent.com/PunishXIV/Splatoon/main/SplatoonScripts/Generic/QuestHighlighter.cs) : Tether yourself to NPCs with Quest Icons above their heads (and the purple/white lights for quest related actions in the world)
       * MSQ/FQ/SQ can all be toggled individually (if you only want msq for example)
    * [In From the Cold](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Quests/In%20from%20the%20cold.md) : Help for several objectives of this scenario
    * [Sage Council](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Quests/Sage%20Council.md) : Help find the NPCs in this annoying quest in Labyrinthos
