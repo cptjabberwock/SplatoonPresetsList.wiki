@@ -1,4 +1,6 @@
 # Dawntrail
+* EX1
+* [Everkeep (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail%20content/Duties/Extreme%20-%20Everkeep.md)
 
 ***
 # Endwalker
