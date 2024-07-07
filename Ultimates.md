@@ -10,7 +10,7 @@
        * [General Fight Triggers](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/0.%20General%20Fight%20triggers.md)
        * [Phase 1 - Vault Knights](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%201%20-%20Vault%20Knights.md)
        * [Phase 2 - Thordan](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%202%20-%20Thordan.md)
-          * [(Script) Ascalon's Mercy Cleaves](https://gist.github.com/Enthusiastus/c28586345023266d87186bcc5b5dc4e9) by Enthusiastus
+          * [(Script) Ascalon's Mercy Cleaves](https://raw.githubusercontent.com/Enthusiastus/Splatoon/dsr_ascalons_mercy/SplatoonScripts/Duties/Endwalker/DSR%20Ascalons%20Mercy.cs) by Enthusiastus
        * [Phase 3 - Nidhogg](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%203%20-%20Nidhogg.md)
        * [Phase 4 - Eyes](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%204%20-%20Eyes.md)
        * [Phase 5 - Alternative Timeline Thordan](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20Dragonsong's%20Reprise/Phase%205%20-%20Alternative%20timeline%20Thordan.md)
