@@ -1,9 +1,9 @@
 # Endwalker
 * 99 - 
 * 97 - 
-* 95 - The Skydeep Cenote
+* [95 - The Skydeep Cenote](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Dungeons/Dawntrail/95%20-%20The%20Skydeep%20Cenote.md) : Boss 2 & 3
 * 93 - 
-* 91 - Ihuykatumu
+* [91 - Ihuykatumu](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Dungeons/Dawntrail/91%20-%20Ihuykatumu.md) : Boss 2 & 3
 
 # Endwalker
 * [90 - The Lunar Subterrane](https://github.com/Ksirashi/Presets/blob/main/Dungeons/Endwalker/The%20Lunar%20Subterrane.md) : Boss 1, 2 & 3
