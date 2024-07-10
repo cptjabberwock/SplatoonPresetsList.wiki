@@ -1,5 +1,5 @@
 # Dawntrail
-* [EX1](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail%20content/Duties/Extreme%20-%20Worqor%20Lar%20Dor.md)
+* [Worqor Lar Dor (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail%20content/Duties/Extreme%20-%20Worqor%20Lar%20Dor.md)
 * [Everkeep (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail%20content/Duties/Extreme%20-%20Everkeep.md)
 
 ***
