@@ -1,5 +1,6 @@
 # Dawntrail
 * [Worqor Lar Dor (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail%20content/Duties/Extreme%20-%20Worqor%20Lar%20Dor.md)
+  * [Lechuck Presets](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Trials/Valigarmanda%20Extreme.md)
 * [Everkeep (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail%20content/Duties/Extreme%20-%20Everkeep.md)
 
 ***
