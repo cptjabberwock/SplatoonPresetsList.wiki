@@ -2,10 +2,10 @@
 * 100 - Tender Valley
 * [100 - The Strayborough Deadwalk](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Dungeons/Dawntrail/100%20-%20The%20Strayborough%20Deadwalk.md) : Boss 1, 2 & 3
 * [100- Alexandria](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Dungeons/Dawntrail/100%20-%20Alexandria.md) : Boss 2 & 3
-* 99 - 
+* 99 - Origenics
 * [97 - Vanguard](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Dungeons/Dawntrail/97%20-%20Vanguard.md) : Boss 1 & 3
 * [95 - The Skydeep Cenote](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Dungeons/Dawntrail/95%20-%20The%20Skydeep%20Cenote.md) : Boss 2 & 3
-* 93 - 
+* 93 - Worqor Zormor
 * [91 - Ihuykatumu](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Dungeons/Dawntrail/91%20-%20Ihuykatumu.md) : Boss 2 & 3
 
 # Endwalker
