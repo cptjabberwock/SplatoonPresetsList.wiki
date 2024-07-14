@@ -1,6 +1,6 @@
 # Endwalker
 * 99 - 
-* 97 - Vanguard
+* [97 - Vanguard](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Dungeons/Dawntrail/97%20-%20Vanguard.md) : Boss 1 & 3
 * [95 - The Skydeep Cenote](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Dungeons/Dawntrail/95%20-%20The%20Skydeep%20Cenote.md) : Boss 2 & 3
 * 93 - 
 * [91 - Ihuykatumu](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Dungeons/Dawntrail/91%20-%20Ihuykatumu.md) : Boss 2 & 3
