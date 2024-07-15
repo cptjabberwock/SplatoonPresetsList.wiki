@@ -1,5 +1,5 @@
 # Endwalker
-* [Eureka Orthos](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Deep%20Dungeon%20-%20Eureka%20Orthos.md)
+* [Eureka Orthos](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker/Duties/Deep%20Dungeon%20-%20Eureka%20Orthos.md)
 * [(JP) Eureka Orthos Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Deep%20Dungeons/Eureka%20Orthos/Eureka-Orthos-Mobs%20(translated).md)
    * Display enemies types of detections (Sight, Proximity, Sound, Touch) (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
    * Display some informations on some bosses
