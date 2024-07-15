@@ -2,7 +2,7 @@
 * [Island Sanctuary](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Island%20sanctuary.md)
 
 # Heavensward
-* [The Diadem](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Heavensward%20conent/Diadem.md)
+* [The Diadem](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Heavensward/Diadem.md)
 * [(JP) The Diadem (Translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/The%20Diadem/The-Diadem%20(translated).md)
    * <details>
       <summary>Features</summary>
