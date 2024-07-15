@@ -19,7 +19,7 @@
      </details>
 * Dragonsong's Reprise (JP Translated) : Placeholder
 ### The Omega Protocol - TOP
-* [The Omega Protocol (Punish)](https://github.com/PunishXIV/Splatoon/tree/main/Presets/Endwalker%20content/Duties/Ultimate%20-%20The%20Omega%20Protocol)
+* [The Omega Protocol (Punish)](https://github.com/PunishXIV/Splatoon/tree/main/Presets/Endwalker/Duties/Ultimate%20-%20The%20Omega%20Protocol)
    * <details>
        <summary>Phases</summary>
 
