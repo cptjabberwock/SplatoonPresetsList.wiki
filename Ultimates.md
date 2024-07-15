@@ -36,14 +36,14 @@
 ***
 # Shadowbringers
 ### The Epic of Alexander - TEA
-* [The Epic of Alexander (Punish)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Shadowbringers%20content/Duties/Ultimate%20-%20The%20Epic%20of%20Alexander.md)
+* [The Epic of Alexander (Punish)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Shadowbringers/Duties/Ultimate%20-%20The%20Epic%20of%20Alexander.md)
 ***
 # Stormblood
 ### The Unending Coil of Bahamut - UCoB
-* [The Unending Coil of Bahamut (Punish)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Duties/Ultimate%20-%20The%20Unending%20Coil%20of%20Bahamud.md)
+* [The Unending Coil of Bahamut (Punish)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood/Duties/Ultimate%20-%20The%20Unending%20Coil%20of%20Bahamud.md)
    * [Nael Phase Callouts](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Ultimates/UCoB.md)
 * The Unending Coil of Bahamut (JP Translated) : Placeholder
 ### The Weapon's Refrain - UWU
-* [The Weapon's Refrain  (Punish)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Duties/Ultimate%20-%20The%20Weapon's%20Refrain.md)
+* [The Weapon's Refrain  (Punish)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood/Duties/Ultimate%20-%20The%20Weapon's%20Refrain.md)
 * The Weapon's Refrain (JP Translated) : Placeholder
 
