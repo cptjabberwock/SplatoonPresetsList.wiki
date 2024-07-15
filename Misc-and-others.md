@@ -10,7 +10,7 @@
 
 # Gathering
 * Mining and Botany
-   * [Highlight Nodes when on the correct job](https://github.com/PunishXIV/Splatoon/blob/main/Presets/DoL%20presets.md)
+   * [Highlight Nodes when on the correct job](https://github.com/PunishXIV/Splatoon/blob/main/Presets/General/DoL%20presets.md)
 
 # General QoL
 * [Ul'dah Vendors Finder](https://github.com/PunishXIV/Splatoon/blob/main/Presets/General/NPC%20finding%20helpers.md)
