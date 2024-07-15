@@ -61,7 +61,7 @@
 ***
 # ${\sf \color{cyan}Stormblood \space (Eureka)}$
 ## Eureka
-* [Eureka Bunny Chests + Misc](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood%20content/Eureka%20Bunny%20Chests%20Locations.md)
+* [Eureka Bunny Chests + Misc](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood/Eureka%20Bunny%20Chests%20Locations.md)
    * <details>
       <summary>Features</summary>
 
