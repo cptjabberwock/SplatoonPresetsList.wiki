@@ -13,7 +13,7 @@
    * [Highlight Nodes when on the correct job](https://github.com/PunishXIV/Splatoon/blob/main/Presets/DoL%20presets.md)
 
 # General QoL
-* [Ul'dah Vendors Finder](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Generic%20presets/NPC%20finding%20helpers.md)
+* [Ul'dah Vendors Finder](https://github.com/PunishXIV/Splatoon/blob/main/Presets/General/NPC%20finding%20helpers.md)
 * [Aether Currents](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Aether%20currents.md)
 * Golden Saucer
    * [Anyway The Wind Blows](https://github.com/thakyZ/SPL_Presets)
