@@ -17,6 +17,8 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
+* 15/07/2024 : Added Dungeon 97, all 3 100 and Extreme Trial 2
+  * **Relinked all Punish presets to their new format**
 * 10/07/2024 : Added Dungeons 91 & 95 (Both Boss 2 & 3) by @Guy_
   * Added Extreme Trial 1 from Punish
 * **03/07/2024 : Release of Splatoon 3.5.1.0 for Dawntrail Release**
