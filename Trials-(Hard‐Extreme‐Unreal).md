@@ -7,13 +7,13 @@
 
 ***
 # Endwalker
-* [The Minstrel's Ballad: Zodiark's Fall](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20Zodiark.md)
-* [The Minstrel's Ballad: Hydaelyn's Call](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20Hydaelyn.md)
-* [The Minstrel's Ballad: Endsinger's Aria](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20Endsinger.md)
-* [Storm's Crown (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20Barbariccia.md)
-* [Mount Ordeals (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20Mount%20Ordeals.md)
-* [The Voidcast Dais (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20The%20Voidcast%20Dais.md)
-* [The Abyssal Fracture (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker%20content/Duties/Extreme%20-%20Abyssal%20Fracture.md)
+* [The Minstrel's Ballad: Zodiark's Fall](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker/Duties/Extreme%20-%20Zodiark.md)
+* [The Minstrel's Ballad: Hydaelyn's Call](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker/Duties/Extreme%20-%20Hydaelyn.md)
+* [The Minstrel's Ballad: Endsinger's Aria](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker/Duties/Extreme%20-%20Endsinger.md)
+* [Storm's Crown (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker/Duties/Extreme%20-%20Barbariccia.md)
+* [Mount Ordeals (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker/Duties/Extreme%20-%20Mount%20Ordeals.md)
+* [The Voidcast Dais (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker/Duties/Extreme%20-%20The%20Voidcast%20Dais.md)
+* [The Abyssal Fracture (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker/Duties/Extreme%20-%20Abyssal%20Fracture.md)
    * [The Abyssal Fracture (Extreme) (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/EW/Zeromus%20(Extreme).md)
    * [The Abyssal Fracture (Normal) (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Trials/EW/Zeromus%20(Normal).md)
 * [The Gilded Araya (@kit & @uri)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Trials/Endwalker/The%20Gilded%20Araya.md)
