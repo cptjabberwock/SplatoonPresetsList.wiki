@@ -1,9 +1,9 @@
 # Combat
 * Player and target presets for combat
-   * [Pixel Perfect, Cones & AOEs around player depending on job](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Player%20and%20target%20presets%20for%20combat.md)
+   * [Pixel Perfect, Cones & AOEs around player depending on job](https://github.com/PunishXIV/Splatoon/blob/main/Presets/General/Player%20and%20target%20presets%20for%20combat.md)
    * [Forced March Arrow & DRK Countdown Living Dead](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/General/General%20Presets.md)
 * General Purpose Duty Presets
-   * [Marker Placements Helper (+ Alternative)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/General-purpose%20duty%20presets.md)
+   * [Marker Placements Helper (+ Alternative)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/General/General-purpose%20duty%20presets.md)
 * Treasure Hunt
    * [The Shifting Gymnasion Agonon](https://github.com/thakyZ/SPL_Presets)
 
