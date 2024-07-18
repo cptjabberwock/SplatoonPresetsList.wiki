@@ -1,4 +1,10 @@
 # Dawntrail
+### The Arcadion Savage
+
+### The Arcadion Normal
+* [M1N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%201%20Normal.md)
+* [M2N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%202%20Normal.md)
+* [M3N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%203%20Normal.md)
 
 ***
 # Endwalker
