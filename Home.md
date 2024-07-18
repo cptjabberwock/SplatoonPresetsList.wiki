@@ -18,7 +18,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 ***
 ### Changelog
 * 18/07/2024 : Added Raids M1-M3 Normal by Aimsucks
-  * Added Dt Quest Leafing th
+  * Added DT Quest helper for "Leafing through the Past"
 * 15/07/2024 : Added Dungeon 97, all 3 100 and Extreme Trial 2
   * **Relinked all Punish presets to their new format**
 * 10/07/2024 : Added Dungeons 91 & 95 (Both Boss 2 & 3) by @Guy_
