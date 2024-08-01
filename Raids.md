@@ -1,5 +1,9 @@
 # Dawntrail
 ### The Arcadion Savage
+* [M1S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%201%20Savage.md)
+* [M2S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%202%20Savage.md)
+* [M3S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%203%20Savage.md)
+* [M4S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%204%20Savage.md)
 
 ### The Arcadion Normal
 * [M1N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%201%20Normal.md)
