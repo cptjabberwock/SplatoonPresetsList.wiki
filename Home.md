@@ -17,6 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
+* 31/07/2024 : Added Raids M1, 3 & 4 Savage (WIP)
 * 20/07/2024 : Added Raids M4 Normal by Aimsucks
 * 18/07/2024 : Added Raids M1-M3 Normal by Aimsucks
   * Added DT Quest helper for "Leafing through the Past"
