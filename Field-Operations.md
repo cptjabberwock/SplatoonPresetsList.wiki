@@ -105,3 +105,5 @@
        * Display the name of the NM triggered by the monsters
        * Display and tether you to the nearby fairy when in range
      </details>
+## Raid
+* Baldesion Arsenal
