@@ -108,3 +108,9 @@
 ## Raid
 * [Baldesion Arsenal
 ](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/Baldesion%20Arsenal.md)
+   * <details>
+      <summary>Features</summary>
+
+       * Raiden : Ame-no-Shakahoko
+       * Absolute Virtue : Astral/Umbral Rays (Growing Circles)
+     </details>
