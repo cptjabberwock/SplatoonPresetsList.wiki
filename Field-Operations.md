@@ -106,4 +106,5 @@
        * Display and tether you to the nearby fairy when in range
      </details>
 ## Raid
-* Baldesion Arsenal
+* [Baldesion Arsenal
+](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/Baldesion%20Arsenal.md)
