@@ -7,7 +7,7 @@
 * The Minstrel's Ballad: Sphene's Burden
 
 ## Unreal
-The Jade Stoa (Unreal) : Current
+* The Jade Stoa (Unreal) : Current
 
 ***
 # Endwalker
