@@ -4,6 +4,7 @@
   * [Mountain of Fire (Green cone of safety) + Thunderous Breath + Avalanche (Leathen)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Trials/Dawntrail/EX1%20-%20Worqor%20Lar%20Dor.md)
 * [Everkeep (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX2%20-%20Everkeep.md)
   * [Vollok/Sync Sword finder helper + Backward/Forward Half + Large Swords (Leathen)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Trials/Dawntrail/EX2%20-%20Everkeep.md)
+* The Minstrel's Ballad: Sphene's Burden
 
 ***
 # Endwalker
