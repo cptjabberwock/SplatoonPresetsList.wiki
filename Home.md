@@ -17,6 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
+* 21/11/2024 : Replaced Trial Ex3 with official Repo link
 * 16/11/2024 : Added Trials Ex3 & Jade Stoa Unreal with temporary JP links
 * 31/07/2024 : Added Raids M1, 2, 3 & 4 Savage
 * 20/07/2024 : Added Raids M4 Normal by Aimsucks
