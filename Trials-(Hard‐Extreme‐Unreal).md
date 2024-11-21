@@ -4,7 +4,7 @@
   * [Mountain of Fire (Green cone of safety) + Thunderous Breath + Avalanche (Leathen)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Trials/Dawntrail/EX1%20-%20Worqor%20Lar%20Dor.md)
 * [Everkeep (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX2%20-%20Everkeep.md)
   * [Vollok/Sync Sword finder helper + Backward/Forward Half + Large Swords (Leathen)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Trials/Dawntrail/EX2%20-%20Everkeep.md)
-* [The Minstrel's Ballad: Sphene's Burden](https://tooleroflight.blog.jp/archives/26130311.html) : Temporary link
+* [The Minstrel's Ballad: Sphene's Burden](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX3%20-%20Sphene's%20Burden.md)
 
 ## Unreal
 * [The Jade Stoa (Unreal)](https://tooleroflight.blog.jp/archives/25771818.html) : Current (temporary link)
