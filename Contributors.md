@@ -11,14 +11,15 @@
 * Enthusiastus
 * [SourP](https://github.com/sourpuh/SplatoonPresets)
 * [buddiman](https://github.com/buddiman/SplatoonPresets)
-
+* Aimsucks
+* Leathen
+* Const Mar
+* EnjoyingTofu
 ### JP
 * [光のツーラー (tooleroflight)](https://tooleroflight.blog.jp/) : a lot of presets are translated from them
 * [Ungeho](https://github.com/ungeho/MyDalamudPresets/tree/main/splatoon)
 * [AkiyoSama](https://github.com/AkiyoKusai)
 * [Yao](https://yaonote.com/)
-
-
 ### CN
 * [MisaUo](https://github.com/MisaUo/SplatoonPresets) Looking over the presets
 
