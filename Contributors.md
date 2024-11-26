@@ -15,7 +15,7 @@
 * Leathen
 * Const Mar
 * EnjoyingTofu
-* Baldicante
+* Baldicante (Thanks for all the ads)
 ### JP
 * [光のツーラー (tooleroflight)](https://tooleroflight.blog.jp/) : a lot of presets are translated from them
 * [Ungeho](https://github.com/ungeho/MyDalamudPresets/tree/main/splatoon)
