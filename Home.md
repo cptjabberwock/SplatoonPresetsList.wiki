@@ -19,6 +19,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 ### Changelog
 * 26/11/2024 : **Added Ultimate Futures Rewritten Phase 1**
   * Added Alliance Raid : Jeuno - The First Walk
+  * Contributors Updated
 * 21/11/2024 : Added Dungeon Yuweyawata Field Station
   * Replaced Trial Ex3 with official Repo link
 * 16/11/2024 : Added Trials Ex3 & Jade Stoa Unreal with temporary JP links
