@@ -1,5 +1,18 @@
 # Dawntrail
+### Futures Rewritten (Ultimate) - FRU
+* [Futures Rewritten (Punish)](https://github.com/PunishXIV/Splatoon/tree/main/Presets/Dawntrail/Raids/Ultimate%20-%20The%20Futures%20Rewritten)
+   * <details>
+       <summary>Phases</summary>
 
+       * General Fight Triggers
+       * [Phase 1 - Fatebreaker](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Ultimate%20-%20The%20Futures%20Rewritten/Phase%201%20-%20Fatebreaker.md)
+       * Phase 2 - 
+       * Phase 3 - 
+       * Phase 4 - 
+       * Phase 5 - 
+       * Phase 6 - 
+       * Phase 7 - 
+     </details>
 ***
 # Endwalker
 ### Dragonsong's Reprise - DSR
