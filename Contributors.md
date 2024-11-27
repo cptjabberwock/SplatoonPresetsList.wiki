@@ -15,6 +15,7 @@
 * Leathen
 * Const Mar
 * EnjoyingTofu
+* Garume
 * Baldicante (Thanks for all the ads)
 ### JP
 * [光のツーラー (tooleroflight)](https://tooleroflight.blog.jp/) : a lot of presets are translated from them
