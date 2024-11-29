@@ -7,7 +7,7 @@
        * General Fight Triggers
        * [Phase 1 - Fatebreaker](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Ultimate%20-%20The%20Futures%20Rewritten/Phase%201%20-%20Fatebreaker.md)
        * [Phase 2 - Usurper of Frost](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Ultimate%20-%20The%20Futures%20Rewritten/Phase%202%20-%20Usurper%20of%20Frost.md)
-       * Phase 3 - 
+       * [Phase 3 - Oracle of Darkness](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Ultimate%20-%20The%20Futures%20Rewritten/Phase%203%20-%20Oracle%20of%20Darkness.md)
        * Phase 4 - 
        * Phase 5 - 
      </details>
