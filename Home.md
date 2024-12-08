@@ -17,6 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
+* 7/12/2024 : **Added Ultimate Futures Rewritten Phase 4**
 * 30/11/2024 : **Added Ultimate Futures Rewritten Phase 2 & 3**
 * 26/11/2024 : **Added Ultimate Futures Rewritten Phase 1**
   * Added Alliance Raid : Jeuno - The First Walk
