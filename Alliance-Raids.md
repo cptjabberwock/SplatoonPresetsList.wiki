@@ -1,4 +1,5 @@
 # Dawntrail
+* The Cloud of Darkness (Chaotic) : Placeholder
 * [Jeuno: The First Walk](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Alliance%20Raids/Jeuno%20-%20The%20First%20Walk.md)
 
 # Endwalker
