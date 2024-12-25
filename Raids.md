@@ -1,4 +1,7 @@
 # Dawntrail
+### Chaotics Alliance Raids
+* [The Cloud of Darkness (Chaotic)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Cloud%20of%20Darkness%20(Chaotic).md)
+
 ### The Arcadion Savage
 * [M1S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%201%20Savage.md)
 * [M2S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%202%20Savage.md)
