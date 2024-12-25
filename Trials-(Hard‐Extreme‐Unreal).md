@@ -7,7 +7,7 @@
 * [The Minstrel's Ballad: Sphene's Burden](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX3%20-%20Sphene's%20Burden.md)
 
 ## Unreal
-* [The Jade Stoa (Unreal)](https://tooleroflight.blog.jp/archives/25771818.html) : Current (temporary link)
+* [The Jade Stoa (Unreal)](https://tooleroflight.blog.jp/archives/25771818.html) : Current (JP presets)
 
 ***
 # Endwalker
