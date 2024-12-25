@@ -1,5 +1,5 @@
 # Dawntrail
-### Chaotics Alliance Raids
+### Alliance Raids (Chaotic) (24 Players)
 * [The Cloud of Darkness (Chaotic)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Cloud%20of%20Darkness%20(Chaotic).md)
 
 ### The Arcadion Savage
