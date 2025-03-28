@@ -5,6 +5,7 @@
 * [Everkeep (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX2%20-%20Everkeep.md)
   * [Vollok/Sync Sword finder helper + Backward/Forward Half + Large Swords (Leathen)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Trials/Dawntrail/EX2%20-%20Everkeep.md)
 * [The Minstrel's Ballad: Sphene's Burden](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX3%20-%20Sphene's%20Burden.md)
+* [Recollection (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX4%20-%20Recollection.md)
 
 ## Unreal
 * [The Jade Stoa (Unreal)](https://tooleroflight.blog.jp/archives/25771818.html) : Current (JP presets)
