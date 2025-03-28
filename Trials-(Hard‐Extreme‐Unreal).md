@@ -8,7 +8,8 @@
 * [Recollection (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX4%20-%20Recollection.md)
 
 ## Unreal
-* [The Jade Stoa (Unreal)](https://tooleroflight.blog.jp/archives/25771818.html) : Current (JP presets)
+* [The Jade Stoa (Unreal)](https://tooleroflight.blog.jp/archives/25771818.html)
+* [Hell's Kier (Unreal)](https://discord.com/channels/1001823907193552978/1107282120541491252/1354469077334364242) : **CURRENT**
 
 ***
 # Endwalker
