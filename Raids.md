@@ -7,12 +7,20 @@
 * [M2S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%202%20Savage.md)
 * [M3S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%203%20Savage.md)
 * [M4S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%204%20Savage.md)
+* M5S
+* M6S
+* M7S
+* M8S
 
 ### The Arcadion Normal
 * [M1N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%201%20Normal.md)
 * [M2N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%202%20Normal.md)
 * [M3N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%203%20Normal.md)
 * [M4N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%204%20Normal.md)
+* M5N
+* M6N
+* M7N
+* [M8N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%208%20Normal.md)
 
 ***
 # Endwalker
