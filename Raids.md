@@ -22,7 +22,7 @@
     * [2/4 Snap Twist Consolidated](https://discord.com/channels/1001823907193552978/1107282120541491252/1355560229869322442)
   * [Moonburn](https://discord.com/channels/1001823907193552978/1107282120541491252/1355602390182662204)
 * [M6N](https://github.com/NebulousByte/SplatoonPresets/blob/main/Raids/Dawntrail/AAC%20Cruiserweight%20M2.md)
-* [M7N](https://discord.com/channels/1001823907193552978/1107282120541491252/1355556272434577489) : *Discord Link*
+* [M7N](https://github.com/NebulousByte/Splatoon/blob/M7/Presets/Dawntrail/Raids/The%20Arcadion%207%20Normal.md)
 * [M8N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%208%20Normal.md)
 
 ***
