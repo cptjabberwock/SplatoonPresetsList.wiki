@@ -18,7 +18,7 @@
 * [M3N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%203%20Normal.md)
 * [M4N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%204%20Normal.md)
 * M5N
-* M6N
+* [M6N](https://github.com/NebulousByte/SplatoonPresets/blob/main/Raids/Dawntrail/AAC%20Cruiserweight%20M2.md)
 * [M7N](https://discord.com/channels/1001823907193552978/1107282120541491252/1355556272434577489) : *Discord Link*
 * [M8N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%208%20Normal.md)
 
