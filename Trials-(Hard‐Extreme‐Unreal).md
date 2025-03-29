@@ -9,7 +9,7 @@
 
 ## Unreal
 * [The Jade Stoa (Unreal)](https://tooleroflight.blog.jp/archives/25771818.html)
-* [Hell's Kier (Unreal)](https://discord.com/channels/1001823907193552978/1107282120541491252/1354469077334364242) : **CURRENT**
+* [Hell's Kier (Unreal)](https://discord.com/channels/1001823907193552978/1107282120541491252/1354469077334364242) : **CURRENT** (Discord Link)
 
 ***
 # Endwalker
