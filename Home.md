@@ -17,6 +17,8 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
+* 02/04/2025 : Added Raids M5S & M6S
+* 29/03/2025 : Added Raids M6 & M7 from @.leathen.  and @johndoe3427 
 * 28/03/2025 : Added Raids M8 Arcadion Normal and Trial EX 4
 * 25/12/2024 : Added Raids The Cloud of Darkness (Chaotic)
 * 10/12/2024 : **Added Ultimate Futures Rewritten Phase 5**
