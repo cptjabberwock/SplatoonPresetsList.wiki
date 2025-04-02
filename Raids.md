@@ -7,8 +7,8 @@
 * [M2S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%202%20Savage.md)
 * [M3S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%203%20Savage.md)
 * [M4S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%204%20Savage.md)
-* M5S
-* M6S
+* [M5S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%205%20Savage.md)
+* [M6S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%206%20Savage.md)
 * M7S
 * M8S
 
