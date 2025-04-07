@@ -9,8 +9,8 @@
 * [M4S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%204%20Savage.md)
 * [M5S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%205%20Savage.md)
 * [M6S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%206%20Savage.md)
-* M7S
-* M8S
+* [M7S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%207%20Savage.md)
+* [M8S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%208%20Savage.md)
 
 ### The Arcadion Normal
 * [M1N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%201%20Normal.md)
