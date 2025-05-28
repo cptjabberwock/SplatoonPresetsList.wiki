@@ -1,5 +1,7 @@
 # ${\sf \color{purple}Dawntrail \space (Occult \space Crescent)}$
 ## Occult Crescent : Southern Horn
+* Critical Engagements
+* Misc
 ***
 # ${\sf \color{orange}Shadowbringer \space (Bozja)}$
 ## Bozja Southern Front
