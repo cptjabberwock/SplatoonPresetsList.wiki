@@ -1,6 +1,6 @@
 # ${\sf \color{purple}Dawntrail \space (Occult \space Crescent)}$
 ## Occult Crescent : Southern Horn
-* [Critical Engagements](https://discord.com/channels/1001823907193552978/1376957411193262181/1377709831015632956) : Discord Thread (for the moment)
+* [Critical Engagements](https://github.com/Leathen-94/Presets/blob/main/DT/The%20Occult%20Crescent/README.md) : Discord Thread (for the moment)
 * Misc
 ***
 # ${\sf \color{orange}Shadowbringer \space (Bozja)}$
