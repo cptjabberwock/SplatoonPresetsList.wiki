@@ -1,12 +1,9 @@
-# ${\sf \color{purple}Dawntrail \space (Occult \space Crescent)}$
-
-<h1><span style="color:purple;">Dawntrail (Occult Crescent)</span></h1>
-
+# 🟣 Occult Crescent *(Dawntrail)*  
 ## Occult Crescent : Southern Horn
 * [Critical Engagements](https://github.com/Leathen-94/Presets/blob/main/DT/The%20Occult%20Crescent/README.md) : Discord Thread (for the moment)
 * Misc
 ***
-# ${\sf \color{orange}Shadowbringer \space (Bozja)}$
+# 🟠 Bozja *(Shadowbringer)*
 ## Bozja Southern Front
 * [Bozja Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Bozja%20CE.md) : 3/15 WIP
 * [Bozja CE & Misc (@Cpt_Jabberwock)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Bozja%20CE%20%26%20Misc.md)
@@ -67,7 +64,7 @@
    * 4th Legion, Orbs, Diablo Armament (need to check this preset)
 
 ***
-# ${\sf \color{cyan}Stormblood \space (Eureka)}$
+# 🔵 Eureka *(Stormblood)*
 ## Eureka
 * [Eureka Bunny Chests + Misc](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Stormblood/Eureka%20Bunny%20Chests%20Locations.md)
    * <details>
