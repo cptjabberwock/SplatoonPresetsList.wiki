@@ -28,4 +28,5 @@
 ***
 ### Other Plugins you may use for Deep Dungeons
 * [OfDungeonsDeep (DeeperDeepDungeonDex)](https://github.com/NotNite/OfDungeonsDeep)
+* MonsterDex
 * [Necrolens](https://github.com/Jukkales/NecroLens)
