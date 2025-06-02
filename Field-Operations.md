@@ -1,4 +1,4 @@
-# 🟠 Occult Crescent *(Dawntrail)*  
+# 🟠 Occult Crescent *(Dawntrail)*
 ## Occult Crescent : Southern Horn
 * [Critical Engagements](https://github.com/Leathen-94/Presets/blob/main/DT/The%20Occult%20Crescent/README.md) : Discord Thread (for the moment)
 * Misc
