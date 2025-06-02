@@ -1,9 +1,9 @@
-# 🟣 Occult Crescent *(Dawntrail)*  
+# 🟠 Occult Crescent *(Dawntrail)*  
 ## Occult Crescent : Southern Horn
 * [Critical Engagements](https://github.com/Leathen-94/Presets/blob/main/DT/The%20Occult%20Crescent/README.md) : Discord Thread (for the moment)
 * Misc
 ***
-# 🟠 Bozja *(Shadowbringer)*
+# 🟣 Bozja *(Shadowbringer)*
 ## Bozja Southern Front
 * [Bozja Critical Engagements (@kit)](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Bozja%20and%20Zadnor/Bozja%20CE.md) : 3/15 WIP
 * [Bozja CE & Misc (@Cpt_Jabberwock)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Bozja%20CE%20%26%20Misc.md)
