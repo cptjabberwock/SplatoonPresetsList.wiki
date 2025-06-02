@@ -1,4 +1,5 @@
 # ${\sf \color{purple}Dawntrail \space (Occult \space Crescent)}$
+<h1><span style="color:purple;">Dawntrail (Occult Crescent)</span></h1>
 ## Occult Crescent : Southern Horn
 * [Critical Engagements](https://github.com/Leathen-94/Presets/blob/main/DT/The%20Occult%20Crescent/README.md) : Discord Thread (for the moment)
 * Misc
