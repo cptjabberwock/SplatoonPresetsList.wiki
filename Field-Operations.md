@@ -1,7 +1,7 @@
 # 🟠 Occult Crescent *(Dawntrail)*
 ## Occult Crescent : Southern Horn
-* [Critical Engagements](https://github.com/Leathen-94/Presets/blob/main/DT/The%20Occult%20Crescent/README.md) : Discord Thread (for the moment)
-* Misc
+* [Critical Engagements](https://github.com/Leathen-94/Presets/blob/main/DT/The%20Occult%20Crescent/README.md)
+* [Misc](https://discord.com/channels/1001823907193552978/1376957411193262181/1377178196545634326) : Discord link
 ***
 # 🟣 Bozja *(Shadowbringer)*
 ## Bozja Southern Front
