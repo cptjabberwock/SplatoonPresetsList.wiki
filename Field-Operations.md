@@ -2,7 +2,7 @@
 ## Occult Crescent : Southern Horn
 * [Critical Engagements](https://github.com/Leathen-94/Presets/blob/main/DT/The%20Occult%20Crescent/README.md)
 * [Misc](https://discord.com/channels/1001823907193552978/1376957411193262181/1377178196545634326) : Discord link
-## 🔴 Raids
+## 🟥 Raids
 * [The Forket Tower : Tower of Blood](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Occult%20Crescent%20-%20The%20Forked%20Tower%20-%20Blood.md#assassins-dagger)
 ***
 # 🟣 Bozja *(Shadowbringer)*
@@ -26,7 +26,7 @@
     * Menenius (Zadnor 2)
     * Lyon (Zadnor 3)
     </details>
-## 🔴 Raids
+## 🟥 Raids
 * [Castrum Lacus Litore](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Bozja/Castrum%20Lacus%20Litore.md)
   * <details>
     <summary>Features</summary>
@@ -112,7 +112,7 @@
        * Display the name of the NM triggered by the monsters
        * Display and tether you to the nearby fairy when in range
      </details>
-## 🔴 Raid
+## 🟥 Raid
 * [Baldesion Arsenal
 ](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Field%20Operations/Eureka/Baldesion%20Arsenal.md)
    * <details>
