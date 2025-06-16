@@ -17,7 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
-* 01/06/2025 : Added Field OP Occult Crescent
+* 01/06/2025 : Added Field Op Occult Crescent
 * 02/04/2025 : Added Raids M5S & M6S
 * 29/03/2025 : Added Raids M6 & M7 from @.leathen.  and @johndoe3427 
 * 28/03/2025 : Added Raids M8 Arcadion Normal and Trial EX 4
