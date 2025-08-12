@@ -17,6 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
+* 12/08/2025 : Added Trials Hell's Kier (Unreal) & DT Ex5
 * 01/06/2025 : Added Field Op Occult Crescent
 * 02/04/2025 : Added Raids M5S & M6S
 * 29/03/2025 : Added Raids M6 & M7 from @.leathen.  and @johndoe3427 
