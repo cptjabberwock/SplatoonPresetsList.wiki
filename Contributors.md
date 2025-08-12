@@ -18,7 +18,7 @@
 * Garume
 * Baldicante (Thanks for all the ads)
 ### JP
-* [光のツーラー (tooleroflight)](https://tooleroflight.blog.jp/) [(Github)](https://github.com/ToolerofLight/myfiles) : a lot of presets are translated from them
+* [光のツーラー (tooleroflight)](https://tooleroflight.blog.jp/) / [(Github)](https://github.com/ToolerofLight/myfiles) : a lot of presets are translated from them
 * [Ungeho](https://github.com/ungeho/MyDalamudPresets/tree/main/splatoon)
 * [AkiyoSama](https://github.com/AkiyoKusai)
 * [Yao](https://yaonote.com/)
