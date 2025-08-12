@@ -1,15 +1,17 @@
 # Dawntrail
-* [Worqor Lar Dor (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX1%20-%20Worqor%20Lar%20Dor.md)
+* [Ex1 - Worqor Lar Dor (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX1%20-%20Worqor%20Lar%20Dor.md)
   * [Worqor Lar Dor (Extreme) (Guy_)](https://github.com/LeChuckXIV/xivstuff/blob/main/Splatoon/Trials/Valigarmanda%20Extreme.md)
   * [Mountain of Fire (Green cone of safety) + Thunderous Breath + Avalanche (Leathen)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Trials/Dawntrail/EX1%20-%20Worqor%20Lar%20Dor.md)
-* [Everkeep (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX2%20-%20Everkeep.md)
+* [Ex2 - Everkeep (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX2%20-%20Everkeep.md)
   * [Vollok/Sync Sword finder helper + Backward/Forward Half + Large Swords (Leathen)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Trials/Dawntrail/EX2%20-%20Everkeep.md)
-* [The Minstrel's Ballad: Sphene's Burden](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX3%20-%20Sphene's%20Burden.md)
-* [Recollection (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX4%20-%20Recollection.md)
+* [Ex3 - The Minstrel's Ballad: Sphene's Burden](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX3%20-%20Sphene's%20Burden.md)
+* [Ex4 - Recollection (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX4%20-%20Recollection.md)
+* [Ex5 - Necron's Embrace](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX5%20-%20Necron's%20Embrace.md)
 
 ## Unreal
 * [The Jade Stoa (Unreal)](https://tooleroflight.blog.jp/archives/25771818.html)
-* [Hell's Kier (Unreal)](https://discord.com/channels/1001823907193552978/1107282120541491252/1354469077334364242) : **CURRENT** (Discord Link)
+* [Hell's Kier (Unreal)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Unreal%20Trials/Hell's%20Kier.md)
+* [The Wreath of Snakes (Unreal)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Unreal%20Trials/The%20Wreath%20of%20Snakes.md) : **Current**
 
 ***
 # Endwalker
