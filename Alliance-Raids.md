@@ -1,5 +1,6 @@
 # Dawntrail
 * [Jeuno: The First Walk](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Alliance%20Raids/Jeuno%20-%20The%20First%20Walk.md)
+* [San d'Oria: The Second Walk](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Alliance%20Raids/San%20d'Oria%20-%20The%20Second%20Walk.md)
 
 # Endwalker
 * [Aglaia](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Alliance%20Raids/Aglaia.md)
