@@ -1,5 +1,5 @@
 # Dawntrail
-* [100 - The Meso Terminal](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Dungeons/100%20-%20Meso%20Terminal.md)
+* [100 - The Meso Terminal](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Dungeons/100%20-%20Meso%20Terminal.md) : Boss 1, 2 & 3
 * [100 - The Underkeep](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Dungeons/100%20-%20Underkeep.md) : Boss 1, 2 & 3
 * [100 - Yuweyawata Field Station](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Dungeons/100%20-%20Yuweyawata%20Field%20Station.md) : Boss 1 & 3
 * [100 - Tender Valley](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Dungeons/100%20-%20Tender%20Valley.md) : Boss 2 & 3
