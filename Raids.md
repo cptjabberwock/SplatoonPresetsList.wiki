@@ -70,6 +70,7 @@
 ***
 # Heavensward
 ### Alexander Savage
+* [A8S](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Heavensward/Raids/Alexander%208%20Savage.md)
 * [A12S](https://github.com/adamchris1992/ffxivsplat/blob/main/Presets/Raids/Heavensward/A12S.md)
 ### Alexander Normal
 * [A6N](https://github.com/buddiman/SplatoonPresets/blob/main/Raids/Heavensward/A6N.md)
