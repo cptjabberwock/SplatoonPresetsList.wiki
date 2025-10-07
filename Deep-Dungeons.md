@@ -1,8 +1,6 @@
-# Dawntrail
-## Pilgrim's Traverse
+# Dawntrail (Pilgrim's Traverse)
 
-# Endwalker
-## Eureka Orthos
+# Endwalker (Eureka Orthos)
 * [Eureka Orthos](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker/Duties/Deep%20Dungeon%20-%20Eureka%20Orthos.md)
 * [(JP) Eureka Orthos Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Deep%20Dungeons/Eureka%20Orthos/Eureka-Orthos-Mobs%20(translated).md)
    * Display enemies types of detections (Sight, Proximity, Sound, Touch) (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
@@ -12,8 +10,7 @@
    * Cairn of Passage detection, Chests detection, Buried treasure Detection
    * Display Dreadbeasts detection & the buff they give on death
 
-# Stormblood
-## Heaven-on-High
+# Stormblood (Heaven-on-High)
 * [(JP) Heaven-on-High Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Deep%20Dungeons/Heaven-on-High/Heaven-on-High-Mobs%20(translated).md) : 21-100
    * Display enemies types of detections (Sight, Proximity, Sound, Touch) (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
    * Display some informations on some bosses
@@ -21,8 +18,7 @@
    * Mimics detection, Mandragoras detection, Traps hitboxes (To use with [Palace Pal](https://github.com/PunishXIV/PalacePal)), etc
    * Cairn of Passage detection, Chests detection, Buried treasure Detection
 
-# A Realm Reborn
-## Palace of the Dead
+# A Realm Reborn (Palace of the Dead)
 * [(JP) Palace of the Dead Mobs (translated)](https://github.com/cptjabberwock/SplatoonPresetsList/blob/main/Community%20Presets/Deep%20Dungeons/Palace%20of%20the%20Dead/Palace-of-The-Dead-Mobs%20(translated).md) : 51-200
    * Display enemies types of detections (Sight, Proximity, Sound, Touch) (To use with [DeepDungeonDex](https://github.com/wolfcomp/DeepDungeonDex))
    * Display some informations on some bosses
