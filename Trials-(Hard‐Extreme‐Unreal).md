@@ -7,6 +7,7 @@
 * [Ex3 - The Minstrel's Ballad: Sphene's Burden](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX3%20-%20Sphene's%20Burden.md)
 * [Ex4 - Recollection (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX4%20-%20Recollection.md)
 * [Ex5 - Necron's Embrace](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX5%20-%20Necron's%20Embrace.md)
+* [Arkveld - The Windward Wilds](https://github.com/ToolerofLight/myfiles/blob/main/Splatoon/%5B7.x%5D%E9%BB%84%E9%87%91%E3%81%AE%E3%83%AC%E3%82%AC%E3%82%B7%E3%83%BC/%E6%A5%B5/%5B7.35%5D%E8%AD%B7%E7%AB%9C%E3%82%A2%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%99%E3%83%AB%E3%83%89%E6%A5%B5.md)
 
 ## Unreal
 * [The Jade Stoa (Unreal)](https://tooleroflight.blog.jp/archives/25771818.html)
