@@ -1,6 +1,6 @@
 # Dawntrail (Pilgrim's Traverse)
 * [Pilgim's Traverse](https://github.com/Leathen-94/Presets/blob/main/Dawntrail/Deep%20Dungeon/Pilgrim's%20Traverse.md): WIP
-  * Bosses 10,20,30,60,70,80,90
+  * Bosses 10 to 100 (some WIP)
   * Trap Names (after Pomander)
   * Accursed Hoards Tether
   * Chests (disabled by default)
