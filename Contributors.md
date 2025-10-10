@@ -12,7 +12,7 @@
 * [SourP](https://github.com/sourpuh/SplatoonPresets)
 * [buddiman](https://github.com/buddiman/SplatoonPresets)
 * Aimsucks
-* Leathen
+* [Leathen](https://github.com/Leathen-94/Presets/tree/main)
 * Const Mar
 * EnjoyingTofu
 * Garume
