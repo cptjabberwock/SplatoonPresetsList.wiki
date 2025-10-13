@@ -1,9 +1,10 @@
 # Dawntrail (Pilgrim's Traverse)
-* [Pilgim's Traverse](https://github.com/Leathen-94/Presets/blob/main/Dawntrail/Deep%20Dungeon/Pilgrim's%20Traverse.md): WIP
-  * Bosses 10 to 100 (some WIP)
-  * Trap Names (after Pomander)
+* [Pilgim's Traverse](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Deep%20Dungeons/Pilgrim's%20Traverse.md)
+  * Bosses mechanics
+  * Trap Names (after Sight)
   * Accursed Hoards Tether
   * Chests (disabled by default)
+  * Floors 51->100 OHK Mechanics
 
 # Endwalker (Eureka Orthos)
 * [Eureka Orthos](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker/Duties/Deep%20Dungeon%20-%20Eureka%20Orthos.md)
