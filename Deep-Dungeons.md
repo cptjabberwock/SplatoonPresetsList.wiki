@@ -11,6 +11,7 @@
   * Mimics detection, Mandragoras detection, Traps hitboxes (To use with [Palace Pal](https://github.com/PunishXIV/PalacePal)), etc
   * Cairn of Passage detection, Chests detection, Buried treasure Detection
     * I'll try to separate in 2 like he did the first 3 before he rolled each one into one big import
+* [The Final Verse Quantum](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Deep%20Dungeons/The%20Final%20Verse%20Quantum.md)
 
 # Endwalker (Eureka Orthos)
 * [Eureka Orthos](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Endwalker/Duties/Deep%20Dungeon%20-%20Eureka%20Orthos.md)
