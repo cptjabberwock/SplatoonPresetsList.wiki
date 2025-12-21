@@ -17,7 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
-* 21/12/2025 : Added Trial Ex 6 Hell on Rails
+* **21/12/2025 : Added Trial Ex 6 Hell on Rails**
 * 09/10/2025 : Added Pilgrim's Traverse to Deep Dungeons
 * 08/10/2025 : Added Arkveld N & E to Trials
 * 17/08/2025 : Added Alliance Raid : San d'Oria - The Second Walk
