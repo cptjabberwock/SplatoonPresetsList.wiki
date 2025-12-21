@@ -3,8 +3,8 @@
   * [Contributors](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Contributors)
 # High-End Duties
 * [Ultimates](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Ultimates)
-* [Raids (Normal/Savages)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Raids)
-* [Trials (Hard/Extreme/Unreal)](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Trials-(Hard%E2%80%90Extreme%E2%80%90Unreal))
+* [Raids](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Raids)
+* [Trials](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Trials-(Hard%E2%80%90Extreme%E2%80%90Unreal))
 * [Variant & Criterion Dungeons](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Variant-&-Criterion-Dungeons)
 # Duties
 * [Alliance Raids](https://github.com/cptjabberwock/SplatoonPresetsList/wiki/Alliance-Raids)
