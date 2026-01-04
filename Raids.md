@@ -28,10 +28,10 @@
 * [M6N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%206%20Normal.md)
 * [M7N](https://github.com/NebulousByte/Splatoon/blob/M7/Presets/Dawntrail/Raids/The%20Arcadion%207%20Normal.md)
 * [M8N](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%208%20Normal.md)
-* M9N
-* M10N
-* M11N
-* M12N
+* [M9N](https://github.com/ToolerofLight/myfiles/blob/main/Splatoon/%5B7.x%5D%E9%BB%84%E9%87%91%E3%81%AE%E3%83%AC%E3%82%AC%E3%82%B7%E3%83%BC/%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB/%5B7.4%5D%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%87%E3%82%A3%E3%82%A2%E3%83%98%E3%83%93%E3%83%BC%E7%B4%9A1%E5%B1%A4%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB%20.md)
+* [M10N](https://github.com/ToolerofLight/myfiles/blob/main/Splatoon/%5B7.x%5D%E9%BB%84%E9%87%91%E3%81%AE%E3%83%AC%E3%82%AC%E3%82%B7%E3%83%BC/%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB/%5B7.4%5D%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%87%E3%82%A3%E3%82%A2%E3%83%98%E3%83%93%E3%83%BC%E7%B4%9A2%E5%B1%A4%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB.md)
+* [M11N](https://github.com/ToolerofLight/myfiles/blob/main/Splatoon/%5B7.x%5D%E9%BB%84%E9%87%91%E3%81%AE%E3%83%AC%E3%82%AC%E3%82%B7%E3%83%BC/%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB/%5B7.4%5D%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%87%E3%82%A3%E3%82%A2%E3%83%98%E3%83%93%E3%83%BC%E7%B4%9A3%E5%B1%A4%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB.md)
+* [M12N](https://github.com/ToolerofLight/myfiles/blob/main/Splatoon/%5B7.x%5D%E9%BB%84%E9%87%91%E3%81%AE%E3%83%AC%E3%82%AC%E3%82%B7%E3%83%BC/%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB/%5B7.4%5D%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%87%E3%82%A3%E3%82%A2%E3%83%98%E3%83%93%E3%83%BC%E7%B4%9A4%E5%B1%A4%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB.md)
 
 ***
 # Endwalker
