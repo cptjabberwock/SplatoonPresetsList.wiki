@@ -1,6 +1,6 @@
 # 🟠 Occult Crescent *(Dawntrail)*
 ## Occult Crescent : Southern Horn
-* [Critical Engagements](https://github.com/Leathen-94/Presets/blob/main/DT/The%20Occult%20Crescent/README.md)
+* [Critical Engagements](https://github.com/Leathen-94/Presets/blob/main/Dawntrail/Field%20Operations/The%20Occult%20Crescent.md)
 * [Misc](https://discord.com/channels/1001823907193552978/1376957411193262181/1377178196545634326) : Discord link
 ## 🟥 Raids
 * [The Forket Tower : Tower of Blood](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Occult%20Crescent%20-%20The%20Forked%20Tower%20-%20Blood.md#assassins-dagger)
