@@ -17,7 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
-* **01/04/2026 : Added V&C Dungeons: The MErchant's Tale & Another Merchant's Tale**
+* **01/04/2026 : Added V&C Dungeons: The Merchant's Tale & Another Merchant's Tale**
 * 22/01/2026 : Added Raids M9->12 Savage
 * 04/01/2026 : Added Raids M9-10 Normal from Tooleroflight (JP) and 11-12 from Leathen
 * 21/12/2025 : Added Trial Ex 6 Hell on Rails
