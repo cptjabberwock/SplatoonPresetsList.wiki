@@ -1,4 +1,5 @@
 # Dawntrail
+* [The Merchant's Tale (Normal)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/V%26C%20Dungeons/The%20Merchant's%20Tale%20(normal).md)
 * [Another Merchant's Tale](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/V%26C%20Dungeons/Another%20Merchant's%20Tale.md)
 ***
 # Endwalker
