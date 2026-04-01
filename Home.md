@@ -17,7 +17,7 @@ Shoutout to the [BossMod Plugin](<https://github.com/awgil/ffxiv_bossmod>) by @V
 
 ***
 ### Changelog
-* **22/01/2025 : Added Raids M9->12 Savage
+* **22/01/2025 : Added Raids M9->12 Savage**
 * **04/01/2025 : Added Raids M9-10 Normal from Tooleroflight (JP) and 11-12 from Leathen**
 * **21/12/2025 : Added Trial Ex 6 Hell on Rails**
 * 09/10/2025 : Added Pilgrim's Traverse to Deep Dungeons
