@@ -7,7 +7,8 @@
 * [Ex3 - The Minstrel's Ballad: Sphene's Burden](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX3%20-%20Sphene's%20Burden.md)
 * [Ex4 - Recollection (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX4%20-%20Recollection.md)
 * [Ex5 - Necron's Embrace](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX5%20-%20Necron's%20Embrace.md)
-* [Ex6 - Hell on Rails](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX6%20-%20Hell%20on%20Rails.md)
+* [Ex6 - Hell on Rails (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX6%20-%20Hell%20on%20Rails.md)
+* [Ex7 - The Unmaking (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EX7%20-%20The%20Unmaking.md)
 * [Monster Hunter Wilds' Arkveld - The Windward Wilds (Extreme)](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Extreme%20Trials/EHMH%20-%20The%20Windward%20Wilds.md)
 * [Monster Hunter Wilds' Arkveld - The Windward Wilds](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Normal%20Trials/The%20Windward%20Wilds.md)
 
