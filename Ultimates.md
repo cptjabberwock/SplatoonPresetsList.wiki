@@ -1,4 +1,15 @@
 # Dawntrail
+### Dancing Mad (Ultimate) - UMAD
+* [Dancing Mad (Punish)](https://github.com/PunishXIV/Splatoon/tree/main/Presets/Dawntrail/Raids/Ultimate%20-%20Dancing%20Mad)
+   * <details>
+       <summary>Phases</summary>
+
+       * [Phase 1](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Ultimate%20-%20Dancing%20Mad/Phase%201.md)
+       * [Phase 2](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Ultimate%20-%20Dancing%20Mad/Phase%202.md)
+       * [Phase 3](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Ultimate%20-%20Dancing%20Mad/Phase%203.md)
+       * [Phase 4](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Ultimate%20-%20Dancing%20Mad/Phase%204.md)
+       * [Phase 5](https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/Ultimate%20-%20Dancing%20Mad/Phase%205.md)
+     </details>
 ### Futures Rewritten (Ultimate) - FRU
 * [Futures Rewritten (Punish)](https://github.com/PunishXIV/Splatoon/tree/main/Presets/Dawntrail/Raids/Ultimate%20-%20The%20Futures%20Rewritten)
    * <details>
